@@ -40,6 +40,10 @@ const { FIXTURES_DIR, fixtureName, normalize } = require('./adapter')
 // What this run has fetched, by request. The commands repeat some requests.
 const recorded = new Map()
 
+// The requests that Drupal didn't answer with a 200. Druxt catches some of
+// those and carries on, so a command that finishes doesn't mean none failed.
+const failed = new Set()
+
 const recordingAdapter = async (config) => {
   const url = normalize(config.url, config.baseURL)
   const method = (config.method || 'get').toLowerCase()
@@ -51,6 +55,10 @@ const recordingAdapter = async (config) => {
       url: baseUrl + url,
       baseURL: undefined,
       adapter: undefined,
+      validateStatus: (status) => status === 200,
+    }).catch((err) => {
+      failed.add(`${key}: ${err.message}`)
+      throw err
     })
     recorded.set(key, {
       file: fixtureName(method, url),
@@ -67,23 +75,28 @@ const recordingAdapter = async (config) => {
 }
 
 /**
- * Replaces the recorded fixtures with this run's.
+ * Replaces the recorded fixtures with this run's, once all of them are
+ * written.
  */
 const save = () => {
-  fs.mkdirSync(FIXTURES_DIR, { recursive: true })
-  for (const file of fs.readdirSync(FIXTURES_DIR)) {
-    if (file.endsWith('.json')) fs.unlinkSync(path.join(FIXTURES_DIR, file))
-  }
+  const staged = `${FIXTURES_DIR}.new`
+  fs.rmSync(staged, { recursive: true, force: true })
+  fs.mkdirSync(staged, { recursive: true })
 
   const manifest = {}
-  for (const [key, { file, body }] of recorded) {
-    fs.writeFileSync(path.join(FIXTURES_DIR, file), body)
+  // In order, so that recording the same site twice changes nothing.
+  for (const key of [...recorded.keys()].sort()) {
+    const { file, body } = recorded.get(key)
+    fs.writeFileSync(path.join(staged, file), body)
     manifest[key] = file
   }
   fs.writeFileSync(
-    path.join(FIXTURES_DIR, 'manifest.json'),
+    path.join(staged, 'manifest.json'),
     JSON.stringify(manifest, null, 2),
   )
+
+  fs.rmSync(FIXTURES_DIR, { recursive: true, force: true })
+  fs.renameSync(staged, FIXTURES_DIR)
 }
 
 /**
@@ -114,6 +127,12 @@ async function main() {
   await stubs(clients(), 'node--recipe')
   await sample(clients(), 'node--recipe', { limit: 3 })
   await views(clients())
+
+  if (failed.size) {
+    throw new Error(
+      `Nothing is saved, because these failed:\n${[...failed].join('\n')}`,
+    )
+  }
 
   save()
   console.log(`\n${recorded.size} fixtures in ${FIXTURES_DIR}`)
