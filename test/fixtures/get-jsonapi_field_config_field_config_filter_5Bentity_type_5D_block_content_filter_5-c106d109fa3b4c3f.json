@@ -1,0 +1,91 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_config--field_config",
+      "id": "4d1347d0-314a-4809-86b4-8336d4a5491b",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/4d1347d0-314a-4809-86b4-8336d4a5491b"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.disclaimer_block",
+            "field.storage.block_content.field_copyright"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.disclaimer_block.field_copyright",
+        "field_name": "field_copyright",
+        "entity_type": "block_content",
+        "bundle": "disclaimer_block",
+        "label": "Copyright",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "allowed_formats": []
+        },
+        "field_type": "text_long"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "e4d7ac5f-2ff6-4e66-8b9c-720144a3634f",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/e4d7ac5f-2ff6-4e66-8b9c-720144a3634f"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.disclaimer_block",
+            "field.storage.block_content.field_disclaimer"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.disclaimer_block.field_disclaimer",
+        "field_name": "field_disclaimer",
+        "entity_type": "block_content",
+        "bundle": "disclaimer_block",
+        "label": "Disclaimer",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "allowed_formats": []
+        },
+        "field_type": "text_long"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=block_content&filter%5Bbundle%5D=disclaimer_block"
+    }
+  }
+}

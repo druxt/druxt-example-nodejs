@@ -1,0 +1,55 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": {
+    "type": "decoupled_settings--settings",
+    "id": "decoupled-settings",
+    "attributes": {
+      "settings": {
+        "system.site": {
+          "langcode": "en",
+          "name": "Druxt examples",
+          "slogan": "",
+          "page": {
+            "403": "",
+            "404": "",
+            "front": "/node"
+          },
+          "weight_select_max": 100,
+          "default_langcode": "en"
+        },
+        "language.negotiation": {
+          "session": {
+            "parameter": "language"
+          },
+          "url": {
+            "source": "path_prefix",
+            "prefixes": {
+              "en": "en",
+              "es": "es"
+            },
+            "domains": {
+              "en": "",
+              "es": ""
+            }
+          },
+          "selected_langcode": "site_default"
+        }
+      },
+      "consumer": null
+    }
+  },
+  "links": {
+    "self": {
+      "href": "http://backend.example/en/jsonapi/decoupled/settings"
+    }
+  }
+}

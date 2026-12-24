@@ -1,0 +1,55 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_config--field_config",
+      "id": "aa70ca5d-29fe-40f8-b6c3-31ef6e376ce8",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/aa70ca5d-29fe-40f8-b6c3-31ef6e376ce8"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.basic",
+            "field.storage.block_content.field_body"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.basic.field_body",
+        "field_name": "field_body",
+        "entity_type": "block_content",
+        "bundle": "basic",
+        "label": "Body",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "allowed_formats": []
+        },
+        "field_type": "text_long"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=block_content&filter%5Bbundle%5D=basic"
+    }
+  }
+}

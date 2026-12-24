@@ -1,0 +1,77 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "5a646a6e-25b1-447c-aba4-f17ca9796099",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/5a646a6e-25b1-447c-aba4-f17ca9796099"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.square",
+            "field.field.media.image.field_media_image",
+            "media.type.image",
+            "responsive_image.styles.square"
+          ],
+          "module": [
+            "layout_builder",
+            "responsive_image"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "media.image.square",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "square",
+        "content": {
+          "field_media_image": {
+            "type": "responsive_image",
+            "label": "visually_hidden",
+            "settings": {
+              "responsive_image_style": "square",
+              "image_link": "",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=media.image.square"
+    }
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_config--field_config",
+      "id": "ee05df94-aa02-4dee-8acc-a6c191c093a5",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/ee05df94-aa02-4dee-8acc-a6c191c093a5"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_cooking_time",
+            "node.type.recipe"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_cooking_time",
+        "field_name": "field_cooking_time",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Cooking time",
+        "description": "",
+        "required": false,
+        "translatable": false,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "min": 0,
+          "max": null,
+          "prefix": "",
+          "suffix": " minutes"
+        },
+        "field_type": "integer"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "0979903c-f558-459b-a264-47e537eff585",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/0979903c-f558-459b-a264-47e537eff585"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_difficulty",
+            "node.type.recipe"
+          ],
+          "module": [
+            "options"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_difficulty",
+        "field_name": "field_difficulty",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Difficulty",
+        "description": "",
+        "required": true,
+        "translatable": false,
+        "default_value": [
+          {
+            "value": "medium"
+          }
+        ],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "list_string"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "29de9c5c-9ed2-4071-82d2-020db78a645b",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/29de9c5c-9ed2-4071-82d2-020db78a645b"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_ingredients",
+            "node.type.recipe"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_ingredients",
+        "field_name": "field_ingredients",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Ingredients",
+        "description": "List the ingredients required for this recipe, one per item.",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "string"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "dc9f9068-aea8-4055-a980-db1491cc6cd6",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/dc9f9068-aea8-4055-a980-db1491cc6cd6"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_media_image",
+            "media.type.image",
+            "node.type.recipe"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_media_image",
+        "field_name": "field_media_image",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Media Image",
+        "description": "",
+        "required": true,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "handler": "default:media",
+          "handler_settings": {
+            "target_bundles": {
+              "image": "image"
+            },
+            "sort": {
+              "field": "_none"
+            },
+            "auto_create": true,
+            "auto_create_bundle": ""
+          }
+        },
+        "field_type": "entity_reference"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "fe870d97-12c8-44cc-a5c1-42b02a7ff12e",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/fe870d97-12c8-44cc-a5c1-42b02a7ff12e"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_number_of_servings",
+            "node.type.recipe"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_number_of_servings",
+        "field_name": "field_number_of_servings",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Number of servings",
+        "description": "",
+        "required": true,
+        "translatable": false,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "min": 0,
+          "max": null,
+          "prefix": "",
+          "suffix": ""
+        },
+        "field_type": "integer"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "b94a207d-ccbe-49fb-872f-7d67f4967a7a",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/b94a207d-ccbe-49fb-872f-7d67f4967a7a"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_preparation_time",
+            "node.type.recipe"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_preparation_time",
+        "field_name": "field_preparation_time",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Preparation time",
+        "description": "",
+        "required": true,
+        "translatable": false,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "min": 0,
+          "max": null,
+          "prefix": "",
+          "suffix": " minutes"
+        },
+        "field_type": "integer"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "43a2382f-57c4-4b35-a6c2-dfee92cf2700",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/43a2382f-57c4-4b35-a6c2-dfee92cf2700"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_recipe_category",
+            "node.type.recipe",
+            "taxonomy.vocabulary.recipe_category"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_recipe_category",
+        "field_name": "field_recipe_category",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Recipe category",
+        "description": "",
+        "required": false,
+        "translatable": false,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "handler": "default:taxonomy_term",
+          "handler_settings": {
+            "target_bundles": {
+              "recipe_category": "recipe_category"
+            },
+            "sort": {
+              "field": "name",
+              "direction": "asc"
+            },
+            "auto_create": false,
+            "auto_create_bundle": ""
+          }
+        },
+        "field_type": "entity_reference"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "1468ba53-555d-4e31-953c-269ec50c68f8",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/1468ba53-555d-4e31-953c-269ec50c68f8"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_recipe_instruction",
+            "node.type.recipe"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_recipe_instruction",
+        "field_name": "field_recipe_instruction",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Directions",
+        "description": "",
+        "required": true,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "allowed_formats": []
+        },
+        "field_type": "text_long"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "081a4405-d527-4328-bae7-151a47009e8e",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/081a4405-d527-4328-bae7-151a47009e8e"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_summary",
+            "node.type.recipe"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_summary",
+        "field_name": "field_summary",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Summary",
+        "description": "Provide a short overview of this recipe.",
+        "required": true,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "allowed_formats": []
+        },
+        "field_type": "text_long"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "e414aa07-d3d2-4dd1-a938-24773770063c",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/e414aa07-d3d2-4dd1-a938-24773770063c"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.field_tags",
+            "node.type.recipe",
+            "taxonomy.vocabulary.tags"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.field_tags",
+        "field_name": "field_tags",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Tags",
+        "description": "Enter a comma-separated list. For example: Vegetarian, Chocolate brownies, Appetizers",
+        "required": false,
+        "translatable": false,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "handler": "default:taxonomy_term",
+          "handler_settings": {
+            "target_bundles": {
+              "tags": "tags"
+            },
+            "sort": {
+              "field": "name",
+              "direction": "asc"
+            },
+            "auto_create": true
+          }
+        },
+        "field_type": "entity_reference"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "e6fd95ca-d1f3-47b1-a490-4cb1e9eeb221",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/e6fd95ca-d1f3-47b1-a490-4cb1e9eeb221"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.node.layout_builder__layout",
+            "node.type.recipe"
+          ],
+          "module": [
+            "layout_builder"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.layout_builder__layout",
+        "field_name": "layout_builder__layout",
+        "entity_type": "node",
+        "bundle": "recipe",
+        "label": "Layout",
+        "description": "",
+        "required": false,
+        "translatable": false,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "layout_section"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=node&filter%5Bbundle%5D=recipe"
+    }
+  }
+}

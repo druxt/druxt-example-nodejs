@@ -1,0 +1,105 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "43c099b5-0a30-44c8-972b-ce52a2a657ff",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/43c099b5-0a30-44c8-972b-ce52a2a657ff"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.audio.field_media_audio_file",
+            "media.type.audio"
+          ],
+          "module": [
+            "file",
+            "path"
+          ]
+        },
+        "drupal_internal__id": "media.audio.default",
+        "targetEntityType": "media",
+        "bundle": "audio",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_media_audio_file": {
+            "type": "file_generic",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "progress_indicator": "throbber"
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 30,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 100,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 5,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true,
+          "name": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_form_display/entity_form_display?filter%5Bdrupal_internal__id%5D=media.audio.default"
+    }
+  }
+}

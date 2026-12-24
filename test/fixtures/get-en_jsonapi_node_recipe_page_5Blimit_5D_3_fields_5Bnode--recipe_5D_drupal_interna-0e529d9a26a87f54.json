@@ -1,0 +1,70 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "node--recipe",
+      "id": "791b424f-1d55-4275-bea2-cd888e51a1ac",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/node/recipe/791b424f-1d55-4275-bea2-cd888e51a1ac?resourceVersion=id%3A58"
+        },
+        "working-copy": {
+          "href": "http://backend.example/en/jsonapi/node/recipe/791b424f-1d55-4275-bea2-cd888e51a1ac?resourceVersion=rel%3Aworking-copy"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "title": "Borscht with pork ribs"
+      }
+    },
+    {
+      "type": "node--recipe",
+      "id": "49817fcb-6fc8-4c1f-8b6a-98f4533a3864",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/node/recipe/49817fcb-6fc8-4c1f-8b6a-98f4533a3864?resourceVersion=id%3A60"
+        },
+        "working-copy": {
+          "href": "http://backend.example/en/jsonapi/node/recipe/49817fcb-6fc8-4c1f-8b6a-98f4533a3864?resourceVersion=rel%3Aworking-copy"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "title": "Fiery chili sauce"
+      }
+    },
+    {
+      "type": "node--recipe",
+      "id": "612d1e81-3223-4b44-9a50-9b5d842d1509",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/node/recipe/612d1e81-3223-4b44-9a50-9b5d842d1509?resourceVersion=id%3A62"
+        },
+        "working-copy": {
+          "href": "http://backend.example/en/jsonapi/node/recipe/612d1e81-3223-4b44-9a50-9b5d842d1509?resourceVersion=rel%3Aworking-copy"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "title": "Crema catalana"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/en/jsonapi/node/recipe?fields%5Bnode--recipe%5D=drupal_internal__id%2Ctitle%2Cname%2Clabel%2Cinfo%2Cdisplay_name%2Clangcode&page%5Blimit%5D=3"
+    },
+    "next": {
+      "href": "http://backend.example/en/jsonapi/node/recipe?page%5Boffset%5D=3&page%5Blimit%5D=3&fields%5Bnode--recipe%5D=drupal_internal__id%2Ctitle%2Cname%2Clabel%2Cinfo%2Cdisplay_name%2Clangcode"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "34ffb26c-bf0f-45d2-bc22-3071294d58cb",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/34ffb26c-bf0f-45d2-bc22-3071294d58cb"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.footer_promo_block",
+            "field.field.block_content.footer_promo_block.field_content_link",
+            "field.field.block_content.footer_promo_block.field_media_image",
+            "field.field.block_content.footer_promo_block.field_summary",
+            "field.field.block_content.footer_promo_block.field_title"
+          ],
+          "module": [
+            "link"
+          ]
+        },
+        "drupal_internal__id": "block_content.footer_promo_block.default",
+        "targetEntityType": "block_content",
+        "bundle": "footer_promo_block",
+        "mode": "default",
+        "content": {
+          "field_content_link": {
+            "type": "link",
+            "label": "hidden",
+            "settings": {
+              "trim_length": 80,
+              "url_only": false,
+              "url_plain": false,
+              "rel": "",
+              "target": ""
+            },
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "medium_8_7",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          },
+          "field_summary": {
+            "type": "basic_string",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 3,
+            "region": "content"
+          },
+          "field_title": {
+            "type": "string",
+            "label": "hidden",
+            "settings": {
+              "link_to_entity": false
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=block_content.footer_promo_block.default"
+    }
+  }
+}

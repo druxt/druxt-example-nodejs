@@ -1,0 +1,70 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "4ef69d9d-5dfc-47ee-82f8-d781c8a2a521",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/4ef69d9d-5dfc-47ee-82f8-d781c8a2a521"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.card_common_alt",
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.article.card_common_alt",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "card_common_alt",
+        "content": {
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_body": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=node.article.card_common_alt"
+    }
+  }
+}

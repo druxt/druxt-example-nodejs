@@ -1,0 +1,77 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "d80d8d86-dbc7-4202-a78b-ecfb3a575114",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/d80d8d86-dbc7-4202-a78b-ecfb3a575114"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.medium_8_7",
+            "field.field.media.image.field_media_image",
+            "image.style.medium_8_7",
+            "media.type.image"
+          ],
+          "module": [
+            "image",
+            "layout_builder"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "media.image.medium_8_7",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "medium_8_7",
+        "content": {
+          "field_media_image": {
+            "type": "image",
+            "label": "visually_hidden",
+            "settings": {
+              "image_link": "",
+              "image_style": "medium_8_7",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=media.image.medium_8_7"
+    }
+  }
+}

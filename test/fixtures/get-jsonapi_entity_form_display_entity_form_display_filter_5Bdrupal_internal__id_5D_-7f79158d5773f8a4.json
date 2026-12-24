@@ -1,0 +1,54 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "bf4783b4-4376-42da-9af4-5a506afb5927",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/bf4783b4-4376-42da-9af4-5a506afb5927"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_form_mode.media.media_library",
+            "field.field.media.audio.field_media_audio_file",
+            "media.type.audio"
+          ]
+        },
+        "drupal_internal__id": "media.audio.media_library",
+        "targetEntityType": "media",
+        "bundle": "audio",
+        "mode": "media_library",
+        "content": [],
+        "hidden": {
+          "created": true,
+          "field_media_audio_file": true,
+          "langcode": true,
+          "moderation_state": true,
+          "name": true,
+          "path": true,
+          "status": true,
+          "uid": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_form_display/entity_form_display?filter%5Bdrupal_internal__id%5D=media.audio.media_library"
+    }
+  }
+}

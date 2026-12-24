@@ -1,0 +1,1560 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "88fafd96-a6aa-47f5-b62c-6c8981935fe5",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/88fafd96-a6aa-47f5-b62c-6c8981935fe5"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.banner_block",
+            "field.field.block_content.banner_block.field_content_link",
+            "field.field.block_content.banner_block.field_media_image",
+            "field.field.block_content.banner_block.field_summary",
+            "field.field.block_content.banner_block.field_title"
+          ],
+          "module": [
+            "link",
+            "media_library"
+          ]
+        },
+        "drupal_internal__id": "block_content.banner_block.default",
+        "targetEntityType": "block_content",
+        "bundle": "banner_block",
+        "mode": "default",
+        "content": {
+          "field_content_link": {
+            "type": "link_default",
+            "weight": 4,
+            "region": "content",
+            "settings": {
+              "placeholder_url": "",
+              "placeholder_title": ""
+            },
+            "third_party_settings": []
+          },
+          "field_media_image": {
+            "type": "media_library_widget",
+            "weight": 6,
+            "region": "content",
+            "settings": {
+              "media_types": []
+            },
+            "third_party_settings": []
+          },
+          "field_summary": {
+            "type": "string_textarea",
+            "weight": 3,
+            "region": "content",
+            "settings": {
+              "rows": 5,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_title": {
+            "type": "string_textfield",
+            "weight": 1,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "info": {
+            "type": "string_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 7,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "8959a1ab-f172-4842-a564-8a045ee7e80a",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/8959a1ab-f172-4842-a564-8a045ee7e80a"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.basic",
+            "field.field.block_content.basic.field_body"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.basic.default",
+        "targetEntityType": "block_content",
+        "bundle": "basic",
+        "mode": "default",
+        "content": {
+          "field_body": {
+            "type": "text_textarea",
+            "weight": -4,
+            "region": "content",
+            "settings": {
+              "rows": 9,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "info": {
+            "type": "string_textfield",
+            "weight": -5,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "9aa7d530-5734-4436-a504-14939f727bff",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/9aa7d530-5734-4436-a504-14939f727bff"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.disclaimer_block",
+            "field.field.block_content.disclaimer_block.field_copyright",
+            "field.field.block_content.disclaimer_block.field_disclaimer"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.disclaimer_block.default",
+        "targetEntityType": "block_content",
+        "bundle": "disclaimer_block",
+        "mode": "default",
+        "content": {
+          "field_copyright": {
+            "type": "text_textarea",
+            "weight": 28,
+            "region": "content",
+            "settings": {
+              "rows": 5,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_disclaimer": {
+            "type": "text_textarea",
+            "weight": 27,
+            "region": "content",
+            "settings": {
+              "rows": 5,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "info": {
+            "type": "string_textfield",
+            "weight": -5,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "063be672-8d92-44c8-abab-906320400fcb",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/063be672-8d92-44c8-abab-906320400fcb"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.footer_promo_block",
+            "field.field.block_content.footer_promo_block.field_content_link",
+            "field.field.block_content.footer_promo_block.field_media_image",
+            "field.field.block_content.footer_promo_block.field_summary",
+            "field.field.block_content.footer_promo_block.field_title"
+          ],
+          "module": [
+            "link",
+            "media_library"
+          ]
+        },
+        "drupal_internal__id": "block_content.footer_promo_block.default",
+        "targetEntityType": "block_content",
+        "bundle": "footer_promo_block",
+        "mode": "default",
+        "content": {
+          "field_content_link": {
+            "type": "link_default",
+            "weight": 4,
+            "region": "content",
+            "settings": {
+              "placeholder_url": "",
+              "placeholder_title": ""
+            },
+            "third_party_settings": []
+          },
+          "field_media_image": {
+            "type": "media_library_widget",
+            "weight": 6,
+            "region": "content",
+            "settings": {
+              "media_types": []
+            },
+            "third_party_settings": []
+          },
+          "field_summary": {
+            "type": "string_textarea",
+            "weight": 3,
+            "region": "content",
+            "settings": {
+              "rows": 5,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_title": {
+            "type": "string_textfield",
+            "weight": 1,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "info": {
+            "type": "string_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 7,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "43c099b5-0a30-44c8-972b-ce52a2a657ff",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/43c099b5-0a30-44c8-972b-ce52a2a657ff"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.audio.field_media_audio_file",
+            "media.type.audio"
+          ],
+          "module": [
+            "file",
+            "path"
+          ]
+        },
+        "drupal_internal__id": "media.audio.default",
+        "targetEntityType": "media",
+        "bundle": "audio",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_media_audio_file": {
+            "type": "file_generic",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "progress_indicator": "throbber"
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 30,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 100,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 5,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true,
+          "name": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "bf4783b4-4376-42da-9af4-5a506afb5927",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/bf4783b4-4376-42da-9af4-5a506afb5927"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_form_mode.media.media_library",
+            "field.field.media.audio.field_media_audio_file",
+            "media.type.audio"
+          ]
+        },
+        "drupal_internal__id": "media.audio.media_library",
+        "targetEntityType": "media",
+        "bundle": "audio",
+        "mode": "media_library",
+        "content": [],
+        "hidden": {
+          "created": true,
+          "field_media_audio_file": true,
+          "langcode": true,
+          "moderation_state": true,
+          "name": true,
+          "path": true,
+          "status": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "0ffc7719-424c-4f83-9529-383e8da14c8f",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/0ffc7719-424c-4f83-9529-383e8da14c8f"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.document.field_media_document",
+            "media.type.document"
+          ],
+          "module": [
+            "file",
+            "path"
+          ]
+        },
+        "drupal_internal__id": "media.document.default",
+        "targetEntityType": "media",
+        "bundle": "document",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_media_document": {
+            "type": "file_generic",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "progress_indicator": "throbber"
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 4,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 100,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 5,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true,
+          "name": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "30a822de-87a1-44b5-bf23-5697a8cb212c",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/30a822de-87a1-44b5-bf23-5697a8cb212c"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_form_mode.media.media_library",
+            "field.field.media.document.field_media_document",
+            "media.type.document"
+          ]
+        },
+        "drupal_internal__id": "media.document.media_library",
+        "targetEntityType": "media",
+        "bundle": "document",
+        "mode": "media_library",
+        "content": [],
+        "hidden": {
+          "created": true,
+          "field_media_document": true,
+          "langcode": true,
+          "moderation_state": true,
+          "name": true,
+          "path": true,
+          "status": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "d36c5075-19c4-42a4-a544-997ece6484c4",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/d36c5075-19c4-42a4-a544-997ece6484c4"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.image.field_media_image",
+            "image.style.thumbnail",
+            "media.type.image"
+          ],
+          "module": [
+            "image",
+            "path"
+          ]
+        },
+        "drupal_internal__id": "media.image.default",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 5,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_media_image": {
+            "type": "image_image",
+            "weight": 1,
+            "region": "content",
+            "settings": {
+              "progress_indicator": "throbber",
+              "preview_image_style": "thumbnail"
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "name": {
+            "type": "string_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 3,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 7,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 6,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 4,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "8a1e27dc-a52a-49ef-970a-0d599ad87bd2",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/8a1e27dc-a52a-49ef-970a-0d599ad87bd2"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_form_mode.media.media_library",
+            "field.field.media.image.field_media_image",
+            "image.style.thumbnail",
+            "media.type.image"
+          ],
+          "module": [
+            "image"
+          ]
+        },
+        "drupal_internal__id": "media.image.media_library",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "media_library",
+        "content": {
+          "field_media_image": {
+            "type": "image_image",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "progress_indicator": "throbber",
+              "preview_image_style": "thumbnail"
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "moderation_state": true,
+          "name": true,
+          "path": true,
+          "status": true,
+          "translation": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "ccc655e7-7d13-42ee-acbc-26afed7c9a71",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/ccc655e7-7d13-42ee-acbc-26afed7c9a71"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.remote_video.field_media_oembed_video",
+            "media.type.remote_video"
+          ],
+          "module": [
+            "media",
+            "path"
+          ]
+        },
+        "drupal_internal__id": "media.remote_video.default",
+        "targetEntityType": "media",
+        "bundle": "remote_video",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_media_oembed_video": {
+            "type": "oembed_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 30,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 100,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 4,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true,
+          "name": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "25b29ab0-29dd-4a41-82cf-619d59d4cfad",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/25b29ab0-29dd-4a41-82cf-619d59d4cfad"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_form_mode.media.media_library",
+            "field.field.media.remote_video.field_media_oembed_video",
+            "media.type.remote_video"
+          ]
+        },
+        "drupal_internal__id": "media.remote_video.media_library",
+        "targetEntityType": "media",
+        "bundle": "remote_video",
+        "mode": "media_library",
+        "content": [],
+        "hidden": {
+          "created": true,
+          "field_media_oembed_video": true,
+          "langcode": true,
+          "moderation_state": true,
+          "name": true,
+          "path": true,
+          "status": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "b442e5f7-a69d-4f6a-9ec2-a0c4bc8bd788",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/b442e5f7-a69d-4f6a-9ec2-a0c4bc8bd788"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.video.field_media_video_file",
+            "media.type.video"
+          ],
+          "module": [
+            "file",
+            "path"
+          ]
+        },
+        "drupal_internal__id": "media.video.default",
+        "targetEntityType": "media",
+        "bundle": "video",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_media_video_file": {
+            "type": "file_generic",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "progress_indicator": "throbber"
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 30,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 100,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 5,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true,
+          "name": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "41e41bd5-375d-4ebb-b965-9ff35f757a4d",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/41e41bd5-375d-4ebb-b965-9ff35f757a4d"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_form_mode.media.media_library",
+            "field.field.media.video.field_media_video_file",
+            "media.type.video"
+          ]
+        },
+        "drupal_internal__id": "media.video.media_library",
+        "targetEntityType": "media",
+        "bundle": "video",
+        "mode": "media_library",
+        "content": [],
+        "hidden": {
+          "created": true,
+          "field_media_video_file": true,
+          "langcode": true,
+          "moderation_state": true,
+          "name": true,
+          "path": true,
+          "status": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "fca7113f-53a2-4ea6-aed7-b38462b0294e",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/fca7113f-53a2-4ea6-aed7-b38462b0294e"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article",
+            "workflows.workflow.editorial"
+          ],
+          "module": [
+            "content_moderation",
+            "media_library",
+            "path",
+            "text"
+          ]
+        },
+        "drupal_internal__id": "node.article.default",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 7,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_body": {
+            "type": "text_textarea",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "rows": 9,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_media_image": {
+            "type": "media_library_widget",
+            "weight": 1,
+            "region": "content",
+            "settings": {
+              "media_types": []
+            },
+            "third_party_settings": []
+          },
+          "field_tags": {
+            "type": "entity_reference_autocomplete_tags",
+            "weight": 4,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 3,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "moderation_state": {
+            "type": "moderation_state_default",
+            "weight": 12,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "promote": {
+            "type": "boolean_checkbox",
+            "weight": 8,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 11,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "sticky": {
+            "type": "boolean_checkbox",
+            "weight": 9,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "title": {
+            "type": "string_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 13,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 6,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "de0ae5ed-661b-455d-811b-60adeec36941",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/de0ae5ed-661b-455d-811b-60adeec36941"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.node.page.body",
+            "field.field.node.page.field_body",
+            "field.field.node.page.layout_builder__layout",
+            "node.type.page",
+            "workflows.workflow.editorial"
+          ],
+          "module": [
+            "content_moderation",
+            "path",
+            "text",
+            "text_with_summary"
+          ]
+        },
+        "drupal_internal__id": "node.page.default",
+        "targetEntityType": "node",
+        "bundle": "page",
+        "mode": "default",
+        "content": {
+          "body": {
+            "type": "text_textarea_with_summary",
+            "weight": 26,
+            "region": "content",
+            "settings": {
+              "rows": 9,
+              "summary_rows": 3,
+              "placeholder": "",
+              "show_summary": false
+            },
+            "third_party_settings": []
+          },
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 2,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_body": {
+            "type": "text_textarea",
+            "weight": 6,
+            "region": "content",
+            "settings": {
+              "rows": 9,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "moderation_state": {
+            "type": "moderation_state_default",
+            "weight": 8,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 5,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 7,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "title": {
+            "type": "string_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 1,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "layout_builder__layout": true,
+          "promote": true,
+          "sticky": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "5480ba59-788c-43a9-b9b2-736847e5910a",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/5480ba59-788c-43a9-b9b2-736847e5910a"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.node.recipe.field_cooking_time",
+            "field.field.node.recipe.field_difficulty",
+            "field.field.node.recipe.field_ingredients",
+            "field.field.node.recipe.field_media_image",
+            "field.field.node.recipe.field_number_of_servings",
+            "field.field.node.recipe.field_preparation_time",
+            "field.field.node.recipe.field_recipe_category",
+            "field.field.node.recipe.field_recipe_instruction",
+            "field.field.node.recipe.field_summary",
+            "field.field.node.recipe.field_tags",
+            "field.field.node.recipe.layout_builder__layout",
+            "node.type.recipe",
+            "workflows.workflow.editorial"
+          ],
+          "module": [
+            "content_moderation",
+            "media_library",
+            "path",
+            "text"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.default",
+        "targetEntityType": "node",
+        "bundle": "recipe",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 15,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_cooking_time": {
+            "type": "number",
+            "weight": 3,
+            "region": "content",
+            "settings": {
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_difficulty": {
+            "type": "options_select",
+            "weight": 5,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_ingredients": {
+            "type": "string_textfield",
+            "weight": 11,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_media_image": {
+            "type": "media_library_widget",
+            "weight": 9,
+            "region": "content",
+            "settings": {
+              "media_types": []
+            },
+            "third_party_settings": []
+          },
+          "field_number_of_servings": {
+            "type": "number",
+            "weight": 4,
+            "region": "content",
+            "settings": {
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_preparation_time": {
+            "type": "number",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_recipe_category": {
+            "type": "options_buttons",
+            "weight": 6,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_recipe_instruction": {
+            "type": "text_textarea",
+            "weight": 13,
+            "region": "content",
+            "settings": {
+              "rows": 5,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_summary": {
+            "type": "text_textarea",
+            "weight": 10,
+            "region": "content",
+            "settings": {
+              "rows": 5,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_tags": {
+            "type": "entity_reference_autocomplete_tags",
+            "weight": 7,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 1,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "moderation_state": {
+            "type": "moderation_state_default",
+            "weight": 20,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 18,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "promote": {
+            "type": "boolean_checkbox",
+            "weight": 16,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 19,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "sticky": {
+            "type": "boolean_checkbox",
+            "weight": 17,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "title": {
+            "type": "string_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 12,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 14,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "08c84d20-6118-44fe-a7d4-2c0b127d0712",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/08c84d20-6118-44fe-a7d4-2c0b127d0712"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.user.user.user_picture",
+            "image.style.thumbnail"
+          ],
+          "module": [
+            "image",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "user.user.default",
+        "targetEntityType": "user",
+        "bundle": "user",
+        "mode": "default",
+        "content": {
+          "account": {
+            "weight": -10,
+            "region": "content"
+          },
+          "contact": {
+            "weight": 5,
+            "region": "content"
+          },
+          "language": {
+            "weight": 0,
+            "region": "content"
+          },
+          "timezone": {
+            "weight": 6,
+            "region": "content"
+          },
+          "user_picture": {
+            "type": "image_image",
+            "weight": -1,
+            "region": "content",
+            "settings": {
+              "progress_indicator": "throbber",
+              "preview_image_style": "thumbnail"
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_form_display/entity_form_display?sort=drupal_internal__id"
+    }
+  }
+}

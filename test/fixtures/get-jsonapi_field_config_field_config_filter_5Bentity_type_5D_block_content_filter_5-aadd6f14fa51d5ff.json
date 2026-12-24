@@ -1,0 +1,162 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_config--field_config",
+      "id": "904ad4e7-ad2f-4df6-8ada-1e04f2407601",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/904ad4e7-ad2f-4df6-8ada-1e04f2407601"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.footer_promo_block",
+            "field.storage.block_content.field_content_link"
+          ],
+          "module": [
+            "link"
+          ]
+        },
+        "drupal_internal__id": "block_content.footer_promo_block.field_content_link",
+        "field_name": "field_content_link",
+        "entity_type": "block_content",
+        "bundle": "footer_promo_block",
+        "label": "Find out more link",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "title": 2,
+          "link_type": 17
+        },
+        "field_type": "link"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "3f175540-800a-4585-a96b-7ca4e241e9c1",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/3f175540-800a-4585-a96b-7ca4e241e9c1"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.footer_promo_block",
+            "field.storage.block_content.field_media_image",
+            "media.type.image"
+          ]
+        },
+        "drupal_internal__id": "block_content.footer_promo_block.field_media_image",
+        "field_name": "field_media_image",
+        "entity_type": "block_content",
+        "bundle": "footer_promo_block",
+        "label": "Media Image",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "handler": "default:media",
+          "handler_settings": {
+            "target_bundles": {
+              "image": "image"
+            },
+            "sort": {
+              "field": "_none"
+            },
+            "auto_create": true,
+            "auto_create_bundle": ""
+          }
+        },
+        "field_type": "entity_reference"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "2836c726-219d-4432-8db5-8b5932a44d8a",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/2836c726-219d-4432-8db5-8b5932a44d8a"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.footer_promo_block",
+            "field.storage.block_content.field_summary"
+          ]
+        },
+        "drupal_internal__id": "block_content.footer_promo_block.field_summary",
+        "field_name": "field_summary",
+        "entity_type": "block_content",
+        "bundle": "footer_promo_block",
+        "label": "Promo text",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "string_long"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "18840cb3-065e-4ce7-822c-c68ca8f21e82",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/18840cb3-065e-4ce7-822c-c68ca8f21e82"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.footer_promo_block",
+            "field.storage.block_content.field_title"
+          ]
+        },
+        "drupal_internal__id": "block_content.footer_promo_block.field_title",
+        "field_name": "field_title",
+        "entity_type": "block_content",
+        "bundle": "footer_promo_block",
+        "label": "Promo title",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "string"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=block_content&filter%5Bbundle%5D=footer_promo_block"
+    }
+  }
+}

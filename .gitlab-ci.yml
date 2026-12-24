@@ -1,0 +1,44 @@
+---
+# GitHub Actions (.github/workflows/ci.yml) is the canonical CI. This
+# pipeline gives a GitLab mirror of the repository the same checks.
+
+stages:
+  - lint
+  - test
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH
+
+default:
+  tags: [docker]
+  timeout: 30m
+  interruptible: true
+
+lint:private:
+  stage: lint
+  image: node:22
+  script:
+    - npm run lint:private
+
+# The unit tests on recorded fixtures, then the command itself against the
+# Umami mock. The oldest Node the package supports, and the current one.
+test:
+  stage: test
+  image: node:$NODE
+  needs: []
+  parallel:
+    matrix:
+      - NODE: ['18', '22']
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  script:
+    - npm ci --cache .npm --prefer-offline
+    - npm test

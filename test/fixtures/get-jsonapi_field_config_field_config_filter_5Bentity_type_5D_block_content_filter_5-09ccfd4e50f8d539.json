@@ -1,0 +1,162 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_config--field_config",
+      "id": "9ba2ec25-0883-462e-8f34-1c03b3355947",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/9ba2ec25-0883-462e-8f34-1c03b3355947"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.banner_block",
+            "field.storage.block_content.field_content_link"
+          ],
+          "module": [
+            "link"
+          ]
+        },
+        "drupal_internal__id": "block_content.banner_block.field_content_link",
+        "field_name": "field_content_link",
+        "entity_type": "block_content",
+        "bundle": "banner_block",
+        "label": "Content Link",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "title": 2,
+          "link_type": 17
+        },
+        "field_type": "link"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "1f42bb72-fddb-4eee-95fc-4d6cf3d3a6d3",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/1f42bb72-fddb-4eee-95fc-4d6cf3d3a6d3"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.banner_block",
+            "field.storage.block_content.field_media_image",
+            "media.type.image"
+          ]
+        },
+        "drupal_internal__id": "block_content.banner_block.field_media_image",
+        "field_name": "field_media_image",
+        "entity_type": "block_content",
+        "bundle": "banner_block",
+        "label": "Media Image",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "handler": "default:media",
+          "handler_settings": {
+            "target_bundles": {
+              "image": "image"
+            },
+            "sort": {
+              "field": "_none"
+            },
+            "auto_create": true,
+            "auto_create_bundle": ""
+          }
+        },
+        "field_type": "entity_reference"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "e0bcd14c-1cf6-4356-8ce0-1f8aad91a5c2",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/e0bcd14c-1cf6-4356-8ce0-1f8aad91a5c2"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.banner_block",
+            "field.storage.block_content.field_summary"
+          ]
+        },
+        "drupal_internal__id": "block_content.banner_block.field_summary",
+        "field_name": "field_summary",
+        "entity_type": "block_content",
+        "bundle": "banner_block",
+        "label": "Summary",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "string_long"
+      }
+    },
+    {
+      "type": "field_config--field_config",
+      "id": "8eeb94c4-65a8-4e4d-aff8-885fba003b6c",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/8eeb94c4-65a8-4e4d-aff8-885fba003b6c"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.banner_block",
+            "field.storage.block_content.field_title"
+          ]
+        },
+        "drupal_internal__id": "block_content.banner_block.field_title",
+        "field_name": "field_title",
+        "entity_type": "block_content",
+        "bundle": "banner_block",
+        "label": "Title",
+        "description": "",
+        "required": false,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "string"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=block_content&filter%5Bbundle%5D=banner_block"
+    }
+  }
+}
