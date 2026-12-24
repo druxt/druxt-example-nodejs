@@ -1,0 +1,70 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "06e163f4-171c-4965-bb48-53ddec98eccc",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/06e163f4-171c-4965-bb48-53ddec98eccc"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.user.user.user_picture",
+            "image.style.thumbnail"
+          ],
+          "module": [
+            "image",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "user.user.default",
+        "targetEntityType": "user",
+        "bundle": "user",
+        "mode": "default",
+        "content": {
+          "member_for": {
+            "weight": 5,
+            "region": "content"
+          },
+          "user_picture": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "content",
+              "image_style": "thumbnail",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=user.user.default"
+    }
+  }
+}

@@ -1,0 +1,2352 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "e418d55c-75e5-4993-b50c-d81d02d37278",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/e418d55c-75e5-4993-b50c-d81d02d37278"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.banner_block",
+            "field.field.block_content.banner_block.field_content_link",
+            "field.field.block_content.banner_block.field_media_image",
+            "field.field.block_content.banner_block.field_summary",
+            "field.field.block_content.banner_block.field_title"
+          ],
+          "module": [
+            "link"
+          ]
+        },
+        "drupal_internal__id": "block_content.banner_block.default",
+        "targetEntityType": "block_content",
+        "bundle": "banner_block",
+        "mode": "default",
+        "content": {
+          "field_content_link": {
+            "type": "link",
+            "label": "hidden",
+            "settings": {
+              "trim_length": 80,
+              "url_only": false,
+              "url_plain": false,
+              "rel": "",
+              "target": ""
+            },
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "scale_crop_7_3_large",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          },
+          "field_summary": {
+            "type": "basic_string",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 3,
+            "region": "content"
+          },
+          "field_title": {
+            "type": "string",
+            "label": "hidden",
+            "settings": {
+              "link_to_entity": false
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "6ab44e57-3895-4302-bd77-1af31bfd9096",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/6ab44e57-3895-4302-bd77-1af31bfd9096"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.basic",
+            "field.field.block_content.basic.field_body"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.basic.default",
+        "targetEntityType": "block_content",
+        "bundle": "basic",
+        "mode": "default",
+        "content": {
+          "field_body": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "edbe80e6-9db1-4028-b68a-0468b977e0c6",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/edbe80e6-9db1-4028-b68a-0468b977e0c6"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.disclaimer_block",
+            "field.field.block_content.disclaimer_block.field_copyright",
+            "field.field.block_content.disclaimer_block.field_disclaimer"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.disclaimer_block.default",
+        "targetEntityType": "block_content",
+        "bundle": "disclaimer_block",
+        "mode": "default",
+        "content": {
+          "field_copyright": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          },
+          "field_disclaimer": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "34ffb26c-bf0f-45d2-bc22-3071294d58cb",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/34ffb26c-bf0f-45d2-bc22-3071294d58cb"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.footer_promo_block",
+            "field.field.block_content.footer_promo_block.field_content_link",
+            "field.field.block_content.footer_promo_block.field_media_image",
+            "field.field.block_content.footer_promo_block.field_summary",
+            "field.field.block_content.footer_promo_block.field_title"
+          ],
+          "module": [
+            "link"
+          ]
+        },
+        "drupal_internal__id": "block_content.footer_promo_block.default",
+        "targetEntityType": "block_content",
+        "bundle": "footer_promo_block",
+        "mode": "default",
+        "content": {
+          "field_content_link": {
+            "type": "link",
+            "label": "hidden",
+            "settings": {
+              "trim_length": 80,
+              "url_only": false,
+              "url_plain": false,
+              "rel": "",
+              "target": ""
+            },
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "medium_8_7",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          },
+          "field_summary": {
+            "type": "basic_string",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 3,
+            "region": "content"
+          },
+          "field_title": {
+            "type": "string",
+            "label": "hidden",
+            "settings": {
+              "link_to_entity": false
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "ae53ef6a-fffc-4f30-8f69-fa83c0fc77af",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/ae53ef6a-fffc-4f30-8f69-fa83c0fc77af"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.audio.field_media_audio_file",
+            "media.type.audio"
+          ],
+          "module": [
+            "file"
+          ]
+        },
+        "drupal_internal__id": "media.audio.default",
+        "targetEntityType": "media",
+        "bundle": "audio",
+        "mode": "default",
+        "content": {
+          "field_media_audio_file": {
+            "type": "file_audio",
+            "label": "visually_hidden",
+            "settings": {
+              "controls": true,
+              "autoplay": false,
+              "loop": false,
+              "multiple_file_display_type": "tags"
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "afd5459f-347b-400a-8232-357a51d769dc",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/afd5459f-347b-400a-8232-357a51d769dc"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.media_library",
+            "field.field.media.audio.field_media_audio_file",
+            "image.style.thumbnail",
+            "media.type.audio"
+          ],
+          "module": [
+            "image"
+          ]
+        },
+        "drupal_internal__id": "media.audio.media_library",
+        "targetEntityType": "media",
+        "bundle": "audio",
+        "mode": "media_library",
+        "content": {
+          "thumbnail": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "",
+              "image_style": "thumbnail",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "field_media_audio_file": true,
+          "langcode": true,
+          "name": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "32c14399-49d8-4dd5-acd8-d1513c69bb96",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/32c14399-49d8-4dd5-acd8-d1513c69bb96"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.document.field_media_document",
+            "media.type.document"
+          ],
+          "module": [
+            "file"
+          ]
+        },
+        "drupal_internal__id": "media.document.default",
+        "targetEntityType": "media",
+        "bundle": "document",
+        "mode": "default",
+        "content": {
+          "field_media_document": {
+            "type": "file_default",
+            "label": "visually_hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "a7ba559d-51be-42ab-9dc7-89e8a94a6bcc",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/a7ba559d-51be-42ab-9dc7-89e8a94a6bcc"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.media_library",
+            "field.field.media.document.field_media_document",
+            "image.style.thumbnail",
+            "media.type.document"
+          ],
+          "module": [
+            "image"
+          ]
+        },
+        "drupal_internal__id": "media.document.media_library",
+        "targetEntityType": "media",
+        "bundle": "document",
+        "mode": "media_library",
+        "content": {
+          "thumbnail": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "",
+              "image_style": "thumbnail",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "field_media_document": true,
+          "langcode": true,
+          "name": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "820d3618-c76c-47cd-8e92-7f2e2e6235b4",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/820d3618-c76c-47cd-8e92-7f2e2e6235b4"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.image.field_media_image",
+            "media.type.image",
+            "responsive_image.styles.3_2_image"
+          ],
+          "module": [
+            "responsive_image"
+          ]
+        },
+        "drupal_internal__id": "media.image.default",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "default",
+        "content": {
+          "field_media_image": {
+            "type": "responsive_image",
+            "label": "visually_hidden",
+            "settings": {
+              "responsive_image_style": "3_2_image",
+              "image_link": "",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "d1c4d496-a1a9-4d50-9a8d-1381713e803d",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/d1c4d496-a1a9-4d50-9a8d-1381713e803d"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.media_library",
+            "field.field.media.image.field_media_image",
+            "image.style.medium",
+            "media.type.image"
+          ],
+          "module": [
+            "image"
+          ]
+        },
+        "drupal_internal__id": "media.image.media_library",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "media_library",
+        "content": {
+          "thumbnail": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "",
+              "image_style": "medium",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "field_media_image": true,
+          "langcode": true,
+          "name": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "d80d8d86-dbc7-4202-a78b-ecfb3a575114",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/d80d8d86-dbc7-4202-a78b-ecfb3a575114"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.medium_8_7",
+            "field.field.media.image.field_media_image",
+            "image.style.medium_8_7",
+            "media.type.image"
+          ],
+          "module": [
+            "image",
+            "layout_builder"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "media.image.medium_8_7",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "medium_8_7",
+        "content": {
+          "field_media_image": {
+            "type": "image",
+            "label": "visually_hidden",
+            "settings": {
+              "image_link": "",
+              "image_style": "medium_8_7",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "99cee2bc-f828-40e2-9f8b-29b3c80339ab",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/99cee2bc-f828-40e2-9f8b-29b3c80339ab"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.responsive_3x2",
+            "field.field.media.image.field_media_image",
+            "media.type.image",
+            "responsive_image.styles.3_2_image"
+          ],
+          "module": [
+            "layout_builder",
+            "responsive_image"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "media.image.responsive_3x2",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "responsive_3x2",
+        "content": {
+          "field_media_image": {
+            "type": "responsive_image",
+            "label": "hidden",
+            "settings": {
+              "responsive_image_style": "3_2_image",
+              "image_link": "",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "2fdf151f-f3fd-4b6a-9913-924d4b1e2ddd",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/2fdf151f-f3fd-4b6a-9913-924d4b1e2ddd"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.scale_crop_7_3_large",
+            "field.field.media.image.field_media_image",
+            "media.type.image",
+            "responsive_image.styles.hero"
+          ],
+          "module": [
+            "layout_builder",
+            "responsive_image"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "media.image.scale_crop_7_3_large",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "scale_crop_7_3_large",
+        "content": {
+          "field_media_image": {
+            "type": "responsive_image",
+            "label": "hidden",
+            "settings": {
+              "responsive_image_style": "hero",
+              "image_link": "",
+              "image_loading": {
+                "attribute": "eager"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "5a646a6e-25b1-447c-aba4-f17ca9796099",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/5a646a6e-25b1-447c-aba4-f17ca9796099"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.square",
+            "field.field.media.image.field_media_image",
+            "media.type.image",
+            "responsive_image.styles.square"
+          ],
+          "module": [
+            "layout_builder",
+            "responsive_image"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "media.image.square",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "square",
+        "content": {
+          "field_media_image": {
+            "type": "responsive_image",
+            "label": "visually_hidden",
+            "settings": {
+              "responsive_image_style": "square",
+              "image_link": "",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "4d79dfec-2961-42c3-9909-e89cf97d8a46",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/4d79dfec-2961-42c3-9909-e89cf97d8a46"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.remote_video.field_media_oembed_video",
+            "media.type.remote_video"
+          ],
+          "module": [
+            "media"
+          ]
+        },
+        "drupal_internal__id": "media.remote_video.default",
+        "targetEntityType": "media",
+        "bundle": "remote_video",
+        "mode": "default",
+        "content": {
+          "field_media_oembed_video": {
+            "type": "oembed",
+            "label": "hidden",
+            "settings": {
+              "max_width": 0,
+              "max_height": 0,
+              "loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "d1b04d7d-5514-4214-b79e-1bcaa78dae80",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/d1b04d7d-5514-4214-b79e-1bcaa78dae80"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.media_library",
+            "field.field.media.remote_video.field_media_oembed_video",
+            "image.style.medium",
+            "media.type.remote_video"
+          ],
+          "module": [
+            "image"
+          ]
+        },
+        "drupal_internal__id": "media.remote_video.media_library",
+        "targetEntityType": "media",
+        "bundle": "remote_video",
+        "mode": "media_library",
+        "content": {
+          "thumbnail": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "",
+              "image_style": "medium",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "field_media_oembed_video": true,
+          "langcode": true,
+          "name": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "86b5eec2-53fb-437c-a7d0-757c743fe7f6",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/86b5eec2-53fb-437c-a7d0-757c743fe7f6"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.video.field_media_video_file",
+            "media.type.video"
+          ],
+          "module": [
+            "file"
+          ]
+        },
+        "drupal_internal__id": "media.video.default",
+        "targetEntityType": "media",
+        "bundle": "video",
+        "mode": "default",
+        "content": {
+          "field_media_video_file": {
+            "type": "file_video",
+            "label": "visually_hidden",
+            "settings": {
+              "controls": true,
+              "autoplay": false,
+              "loop": false,
+              "multiple_file_display_type": "tags",
+              "muted": false,
+              "playsinline": false,
+              "width": 640,
+              "height": 480
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "52f1f1ca-bbed-43cd-b578-8960ecfe7d6c",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/52f1f1ca-bbed-43cd-b578-8960ecfe7d6c"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.media_library",
+            "field.field.media.video.field_media_video_file",
+            "image.style.thumbnail",
+            "media.type.video"
+          ],
+          "module": [
+            "image"
+          ]
+        },
+        "drupal_internal__id": "media.video.media_library",
+        "targetEntityType": "media",
+        "bundle": "video",
+        "mode": "media_library",
+        "content": {
+          "thumbnail": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "",
+              "image_style": "thumbnail",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "field_media_video_file": true,
+          "langcode": true,
+          "name": true,
+          "uid": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "ecad1c1c-0277-4158-af00-598a8817f15f",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/ecad1c1c-0277-4158-af00-598a8817f15f"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.card",
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.article.card",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "card",
+        "content": {
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_body": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "92da42c6-2146-4af2-93f5-fd9b2cebdfb1",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/92da42c6-2146-4af2-93f5-fd9b2cebdfb1"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.card_common",
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.article.card_common",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "card_common",
+        "content": {
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_body": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "4ef69d9d-5dfc-47ee-82f8-d781c8a2a521",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/4ef69d9d-5dfc-47ee-82f8-d781c8a2a521"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.card_common_alt",
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.article.card_common_alt",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "card_common_alt",
+        "content": {
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_body": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "bfc8f272-65f9-4467-9aed-5bd69f1fc189",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/bfc8f272-65f9-4467-9aed-5bd69f1fc189"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "layout_builder",
+            "text",
+            "user"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "node.article.default",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "default",
+        "content": {
+          "field_body": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 3,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          },
+          "field_tags": {
+            "type": "entity_reference_label",
+            "label": "above",
+            "settings": {
+              "link": true
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          },
+          "links": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "a2de887a-a9ea-469b-be84-383cdaf4661e",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/a2de887a-a9ea-469b-be84-383cdaf4661e"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.full",
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "layout_builder",
+            "layout_discovery",
+            "text",
+            "user"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": true,
+            "allow_custom": true
+          }
+        },
+        "drupal_internal__id": "node.article.full",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "full",
+        "content": {
+          "content_moderation_control": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 5,
+            "region": "content"
+          },
+          "field_body": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 3,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          },
+          "field_tags": {
+            "type": "entity_reference_label",
+            "label": "inline",
+            "settings": {
+              "link": true
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          },
+          "links": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "a6e8b8cd-f111-4877-bab5-e4131a159875",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/a6e8b8cd-f111-4877-bab5-e4131a159875"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.rss",
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.article.rss",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "rss",
+        "content": {
+          "links": {
+            "weight": 100,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_body": true,
+          "field_media_image": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "c8432fe7-5ef3-4f38-8244-5c84b2c76f36",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/c8432fe7-5ef3-4f38-8244-5c84b2c76f36"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.teaser",
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article"
+          ],
+          "module": [
+            "text",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.article.teaser",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "teaser",
+        "content": {
+          "field_body": {
+            "type": "text_trimmed",
+            "label": "hidden",
+            "settings": {
+              "trim_length": 600
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          },
+          "field_tags": {
+            "type": "entity_reference_label",
+            "label": "above",
+            "settings": {
+              "link": true
+            },
+            "third_party_settings": [],
+            "weight": 3,
+            "region": "content"
+          },
+          "links": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "e3c7f15d-f47c-42e1-96dd-7d03d287b8e4",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/e3c7f15d-f47c-42e1-96dd-7d03d287b8e4"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.node.page.body",
+            "field.field.node.page.field_body",
+            "field.field.node.page.layout_builder__layout",
+            "node.type.page"
+          ],
+          "module": [
+            "layout_builder",
+            "text",
+            "user"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "node.page.default",
+        "targetEntityType": "node",
+        "bundle": "page",
+        "mode": "default",
+        "content": {
+          "body": {
+            "type": "text_default",
+            "label": "above",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 3,
+            "region": "content"
+          },
+          "content_moderation_control": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          },
+          "field_body": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          },
+          "links": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "6157390d-3377-4188-834c-56d9269c9738",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/6157390d-3377-4188-834c-56d9269c9738"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.full",
+            "field.field.node.page.body",
+            "field.field.node.page.field_body",
+            "field.field.node.page.layout_builder__layout",
+            "node.type.page"
+          ],
+          "module": [
+            "layout_builder",
+            "layout_discovery",
+            "text",
+            "user"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": true,
+            "allow_custom": true
+          }
+        },
+        "drupal_internal__id": "node.page.full",
+        "targetEntityType": "node",
+        "bundle": "page",
+        "mode": "full",
+        "content": {
+          "content_moderation_control": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          },
+          "field_body": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          },
+          "links": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "body": true,
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "1b8de579-2c9e-444b-9f5d-2d13fa4a5b0e",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/1b8de579-2c9e-444b-9f5d-2d13fa4a5b0e"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.teaser",
+            "field.field.node.page.body",
+            "field.field.node.page.field_body",
+            "field.field.node.page.layout_builder__layout",
+            "node.type.page"
+          ],
+          "module": [
+            "text",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.page.teaser",
+        "targetEntityType": "node",
+        "bundle": "page",
+        "mode": "teaser",
+        "content": {
+          "field_body": {
+            "type": "text_trimmed",
+            "label": "hidden",
+            "settings": {
+              "trim_length": 600
+            },
+            "third_party_settings": [],
+            "weight": 100,
+            "region": "content"
+          },
+          "links": {
+            "weight": 101,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "body": true,
+          "content_moderation_control": true,
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "03d19e98-4106-4ad8-9aa3-a7c290119b08",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/03d19e98-4106-4ad8-9aa3-a7c290119b08"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.card",
+            "field.field.node.recipe.field_cooking_time",
+            "field.field.node.recipe.field_difficulty",
+            "field.field.node.recipe.field_ingredients",
+            "field.field.node.recipe.field_media_image",
+            "field.field.node.recipe.field_number_of_servings",
+            "field.field.node.recipe.field_preparation_time",
+            "field.field.node.recipe.field_recipe_category",
+            "field.field.node.recipe.field_recipe_instruction",
+            "field.field.node.recipe.field_summary",
+            "field.field.node.recipe.field_tags",
+            "field.field.node.recipe.layout_builder__layout",
+            "node.type.recipe"
+          ],
+          "module": [
+            "options",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.card",
+        "targetEntityType": "node",
+        "bundle": "recipe",
+        "mode": "card",
+        "content": {
+          "field_difficulty": {
+            "type": "list_default",
+            "label": "inline",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_cooking_time": true,
+          "field_ingredients": true,
+          "field_number_of_servings": true,
+          "field_preparation_time": true,
+          "field_recipe_category": true,
+          "field_recipe_instruction": true,
+          "field_summary": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "be382f21-e337-4f3a-8e1d-a7340db515dd",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/be382f21-e337-4f3a-8e1d-a7340db515dd"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.card_common",
+            "field.field.node.recipe.field_cooking_time",
+            "field.field.node.recipe.field_difficulty",
+            "field.field.node.recipe.field_ingredients",
+            "field.field.node.recipe.field_media_image",
+            "field.field.node.recipe.field_number_of_servings",
+            "field.field.node.recipe.field_preparation_time",
+            "field.field.node.recipe.field_recipe_category",
+            "field.field.node.recipe.field_recipe_instruction",
+            "field.field.node.recipe.field_summary",
+            "field.field.node.recipe.field_tags",
+            "field.field.node.recipe.layout_builder__layout",
+            "node.type.recipe"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.card_common",
+        "targetEntityType": "node",
+        "bundle": "recipe",
+        "mode": "card_common",
+        "content": {
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_cooking_time": true,
+          "field_difficulty": true,
+          "field_ingredients": true,
+          "field_number_of_servings": true,
+          "field_preparation_time": true,
+          "field_recipe_category": true,
+          "field_recipe_instruction": true,
+          "field_summary": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "9f642ded-a110-49e6-bd45-0a5bf36bd8f1",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/9f642ded-a110-49e6-bd45-0a5bf36bd8f1"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.card_common_alt",
+            "field.field.node.recipe.field_cooking_time",
+            "field.field.node.recipe.field_difficulty",
+            "field.field.node.recipe.field_ingredients",
+            "field.field.node.recipe.field_media_image",
+            "field.field.node.recipe.field_number_of_servings",
+            "field.field.node.recipe.field_preparation_time",
+            "field.field.node.recipe.field_recipe_category",
+            "field.field.node.recipe.field_recipe_instruction",
+            "field.field.node.recipe.field_summary",
+            "field.field.node.recipe.field_tags",
+            "field.field.node.recipe.layout_builder__layout",
+            "node.type.recipe"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.card_common_alt",
+        "targetEntityType": "node",
+        "bundle": "recipe",
+        "mode": "card_common_alt",
+        "content": {
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "square",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_cooking_time": true,
+          "field_difficulty": true,
+          "field_ingredients": true,
+          "field_number_of_servings": true,
+          "field_preparation_time": true,
+          "field_recipe_category": true,
+          "field_recipe_instruction": true,
+          "field_summary": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "9fcfe8a4-c67e-42d4-911f-2cf13fa4456b",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/9fcfe8a4-c67e-42d4-911f-2cf13fa4456b"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.node.recipe.field_cooking_time",
+            "field.field.node.recipe.field_difficulty",
+            "field.field.node.recipe.field_ingredients",
+            "field.field.node.recipe.field_media_image",
+            "field.field.node.recipe.field_number_of_servings",
+            "field.field.node.recipe.field_preparation_time",
+            "field.field.node.recipe.field_recipe_category",
+            "field.field.node.recipe.field_recipe_instruction",
+            "field.field.node.recipe.field_summary",
+            "field.field.node.recipe.field_tags",
+            "field.field.node.recipe.layout_builder__layout",
+            "node.type.recipe"
+          ],
+          "module": [
+            "options",
+            "text",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.default",
+        "targetEntityType": "node",
+        "bundle": "recipe",
+        "mode": "default",
+        "content": {
+          "field_cooking_time": {
+            "type": "number_integer",
+            "label": "above",
+            "settings": {
+              "thousand_separator": "",
+              "prefix_suffix": true
+            },
+            "third_party_settings": [],
+            "weight": 6,
+            "region": "content"
+          },
+          "field_difficulty": {
+            "type": "list_default",
+            "label": "above",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 8,
+            "region": "content"
+          },
+          "field_ingredients": {
+            "type": "string",
+            "label": "above",
+            "settings": {
+              "link_to_entity": false
+            },
+            "third_party_settings": [],
+            "weight": 9,
+            "region": "content"
+          },
+          "field_media_image": {
+            "type": "entity_reference_entity_view",
+            "label": "hidden",
+            "settings": {
+              "view_mode": "responsive_3x2",
+              "link": false
+            },
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          },
+          "field_number_of_servings": {
+            "type": "number_integer",
+            "label": "above",
+            "settings": {
+              "thousand_separator": "",
+              "prefix_suffix": true
+            },
+            "third_party_settings": [],
+            "weight": 7,
+            "region": "content"
+          },
+          "field_preparation_time": {
+            "type": "number_integer",
+            "label": "above",
+            "settings": {
+              "thousand_separator": "",
+              "prefix_suffix": true
+            },
+            "third_party_settings": [],
+            "weight": 5,
+            "region": "content"
+          },
+          "field_recipe_category": {
+            "type": "entity_reference_label",
+            "label": "above",
+            "settings": {
+              "link": true
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          },
+          "field_recipe_instruction": {
+            "type": "text_default",
+            "label": "above",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 10,
+            "region": "content"
+          },
+          "field_summary": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          },
+          "field_tags": {
+            "type": "entity_reference_label",
+            "label": "above",
+            "settings": {
+              "link": true
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          },
+          "links": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 11,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "7419c692-a8a2-4ac3-9403-b3437431d4f6",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/7419c692-a8a2-4ac3-9403-b3437431d4f6"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.full",
+            "field.field.node.recipe.field_cooking_time",
+            "field.field.node.recipe.field_difficulty",
+            "field.field.node.recipe.field_ingredients",
+            "field.field.node.recipe.field_media_image",
+            "field.field.node.recipe.field_number_of_servings",
+            "field.field.node.recipe.field_preparation_time",
+            "field.field.node.recipe.field_recipe_category",
+            "field.field.node.recipe.field_recipe_instruction",
+            "field.field.node.recipe.field_summary",
+            "field.field.node.recipe.field_tags",
+            "field.field.node.recipe.layout_builder__layout",
+            "node.type.recipe",
+            "views.view.related_recipes"
+          ],
+          "module": [
+            "layout_builder",
+            "layout_discovery",
+            "options",
+            "text",
+            "user",
+            "views"
+          ],
+          "theme": [
+            "umami"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": true,
+            "allow_custom": true
+          }
+        },
+        "drupal_internal__id": "node.recipe.full",
+        "targetEntityType": "node",
+        "bundle": "recipe",
+        "mode": "full",
+        "content": {
+          "content_moderation_control": {
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 10,
+            "region": "content"
+          },
+          "field_cooking_time": {
+            "type": "number_integer",
+            "label": "inline",
+            "settings": {
+              "thousand_separator": "",
+              "prefix_suffix": true
+            },
+            "third_party_settings": [],
+            "weight": 5,
+            "region": "content"
+          },
+          "field_difficulty": {
+            "type": "list_default",
+            "label": "inline",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 7,
+            "region": "content"
+          },
+          "field_ingredients": {
+            "type": "string",
+            "label": "above",
+            "settings": {
+              "link_to_entity": false
+            },
+            "third_party_settings": [],
+            "weight": 8,
+            "region": "content"
+          },
+          "field_number_of_servings": {
+            "type": "number_integer",
+            "label": "inline",
+            "settings": {
+              "thousand_separator": "",
+              "prefix_suffix": false
+            },
+            "third_party_settings": [],
+            "weight": 6,
+            "region": "content"
+          },
+          "field_preparation_time": {
+            "type": "number_integer",
+            "label": "inline",
+            "settings": {
+              "thousand_separator": "",
+              "prefix_suffix": true
+            },
+            "third_party_settings": [],
+            "weight": 4,
+            "region": "content"
+          },
+          "field_recipe_category": {
+            "type": "entity_reference_label",
+            "label": "inline",
+            "settings": {
+              "link": true
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          },
+          "field_recipe_instruction": {
+            "type": "text_default",
+            "label": "above",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 9,
+            "region": "content"
+          },
+          "field_summary": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          },
+          "field_tags": {
+            "type": "entity_reference_label",
+            "label": "inline",
+            "settings": {
+              "link": true
+            },
+            "third_party_settings": [],
+            "weight": 2,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "field_media_image": true,
+          "langcode": true,
+          "layout_builder__layout": true,
+          "links": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "13451285-6ff2-4174-86a9-62ef8d9607b0",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/13451285-6ff2-4174-86a9-62ef8d9607b0"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.node.teaser",
+            "field.field.node.recipe.field_cooking_time",
+            "field.field.node.recipe.field_difficulty",
+            "field.field.node.recipe.field_ingredients",
+            "field.field.node.recipe.field_media_image",
+            "field.field.node.recipe.field_number_of_servings",
+            "field.field.node.recipe.field_preparation_time",
+            "field.field.node.recipe.field_recipe_category",
+            "field.field.node.recipe.field_recipe_instruction",
+            "field.field.node.recipe.field_summary",
+            "field.field.node.recipe.field_tags",
+            "field.field.node.recipe.layout_builder__layout",
+            "node.type.recipe"
+          ],
+          "module": [
+            "user"
+          ]
+        },
+        "drupal_internal__id": "node.recipe.teaser",
+        "targetEntityType": "node",
+        "bundle": "recipe",
+        "mode": "teaser",
+        "content": {
+          "links": {
+            "weight": 100,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "content_moderation_control": true,
+          "field_cooking_time": true,
+          "field_difficulty": true,
+          "field_ingredients": true,
+          "field_media_image": true,
+          "field_number_of_servings": true,
+          "field_preparation_time": true,
+          "field_recipe_category": true,
+          "field_recipe_instruction": true,
+          "field_summary": true,
+          "field_tags": true,
+          "langcode": true,
+          "layout_builder__layout": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "d39eb965-d919-41c8-aea4-2be4f639df12",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/d39eb965-d919-41c8-aea4-2be4f639df12"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "taxonomy.vocabulary.recipe_category"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "taxonomy_term.recipe_category.default",
+        "targetEntityType": "taxonomy_term",
+        "bundle": "recipe_category",
+        "mode": "default",
+        "content": {
+          "description": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "981cfb9f-d39c-4eae-bd4d-71b8677aaa82",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/981cfb9f-d39c-4eae-bd4d-71b8677aaa82"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "taxonomy.vocabulary.tags"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "taxonomy_term.tags.default",
+        "targetEntityType": "taxonomy_term",
+        "bundle": "tags",
+        "mode": "default",
+        "content": {
+          "description": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "f159774a-3056-4395-89e0-688309aacf1a",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/f159774a-3056-4395-89e0-688309aacf1a"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.user.compact",
+            "field.field.user.user.user_picture",
+            "image.style.thumbnail"
+          ],
+          "module": [
+            "image",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "user.user.compact",
+        "targetEntityType": "user",
+        "bundle": "user",
+        "mode": "compact",
+        "content": {
+          "user_picture": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "content",
+              "image_style": "thumbnail",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "member_for": true
+        }
+      }
+    },
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "06e163f4-171c-4965-bb48-53ddec98eccc",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/06e163f4-171c-4965-bb48-53ddec98eccc"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.user.user.user_picture",
+            "image.style.thumbnail"
+          ],
+          "module": [
+            "image",
+            "user"
+          ]
+        },
+        "drupal_internal__id": "user.user.default",
+        "targetEntityType": "user",
+        "bundle": "user",
+        "mode": "default",
+        "content": {
+          "member_for": {
+            "weight": 5,
+            "region": "content"
+          },
+          "user_picture": {
+            "type": "image",
+            "label": "hidden",
+            "settings": {
+              "image_link": "content",
+              "image_style": "thumbnail",
+              "image_loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?sort=drupal_internal__id"
+    }
+  }
+}

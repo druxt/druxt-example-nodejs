@@ -1,0 +1,173 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "fca7113f-53a2-4ea6-aed7-b38462b0294e",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/fca7113f-53a2-4ea6-aed7-b38462b0294e"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.node.article.field_body",
+            "field.field.node.article.field_media_image",
+            "field.field.node.article.field_tags",
+            "field.field.node.article.layout_builder__layout",
+            "node.type.article",
+            "workflows.workflow.editorial"
+          ],
+          "module": [
+            "content_moderation",
+            "media_library",
+            "path",
+            "text"
+          ]
+        },
+        "drupal_internal__id": "node.article.default",
+        "targetEntityType": "node",
+        "bundle": "article",
+        "mode": "default",
+        "content": {
+          "created": {
+            "type": "datetime_timestamp",
+            "weight": 7,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "field_body": {
+            "type": "text_textarea",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "rows": 9,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "field_media_image": {
+            "type": "media_library_widget",
+            "weight": 1,
+            "region": "content",
+            "settings": {
+              "media_types": []
+            },
+            "third_party_settings": []
+          },
+          "field_tags": {
+            "type": "entity_reference_autocomplete_tags",
+            "weight": 4,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 3,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "moderation_state": {
+            "type": "moderation_state_default",
+            "weight": 12,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "path": {
+            "type": "path",
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "promote": {
+            "type": "boolean_checkbox",
+            "weight": 8,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "status": {
+            "type": "boolean_checkbox",
+            "weight": 11,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "sticky": {
+            "type": "boolean_checkbox",
+            "weight": 9,
+            "region": "content",
+            "settings": {
+              "display_label": true
+            },
+            "third_party_settings": []
+          },
+          "title": {
+            "type": "string_textfield",
+            "weight": 0,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 13,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          },
+          "uid": {
+            "type": "entity_reference_autocomplete",
+            "weight": 6,
+            "region": "content",
+            "settings": {
+              "match_operator": "CONTAINS",
+              "match_limit": 10,
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "layout_builder__layout": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_form_display/entity_form_display?filter%5Bdrupal_internal__id%5D=node.article.default"
+    }
+  }
+}

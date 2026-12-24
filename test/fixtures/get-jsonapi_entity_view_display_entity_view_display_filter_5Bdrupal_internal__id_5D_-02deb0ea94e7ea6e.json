@@ -1,0 +1,77 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "2fdf151f-f3fd-4b6a-9913-924d4b1e2ddd",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/2fdf151f-f3fd-4b6a-9913-924d4b1e2ddd"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "core.entity_view_mode.media.scale_crop_7_3_large",
+            "field.field.media.image.field_media_image",
+            "media.type.image",
+            "responsive_image.styles.hero"
+          ],
+          "module": [
+            "layout_builder",
+            "responsive_image"
+          ]
+        },
+        "third_party_settings": {
+          "layout_builder": {
+            "enabled": false,
+            "allow_custom": false
+          }
+        },
+        "drupal_internal__id": "media.image.scale_crop_7_3_large",
+        "targetEntityType": "media",
+        "bundle": "image",
+        "mode": "scale_crop_7_3_large",
+        "content": {
+          "field_media_image": {
+            "type": "responsive_image",
+            "label": "hidden",
+            "settings": {
+              "responsive_image_style": "hero",
+              "image_link": "",
+              "image_loading": {
+                "attribute": "eager"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 1,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=media.image.scale_crop_7_3_large"
+    }
+  }
+}

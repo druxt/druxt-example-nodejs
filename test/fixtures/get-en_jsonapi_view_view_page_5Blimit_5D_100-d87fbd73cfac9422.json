@@ -1,10 +1,10 @@
 {
   "jsonapi": {
-    "version": "1.0",
+    "version": "1.1",
     "meta": {
       "links": {
         "self": {
-          "href": "http://jsonapi.org/format/1.0/"
+          "href": "https://jsonapi.org/format/1.1/"
         }
       }
     }
@@ -12,18 +12,23 @@
   "data": [
     {
       "type": "view--view",
-      "id": "52f8e553-38b0-4b54-876f-102b284c5a23",
+      "id": "07078d9b-fc18-44d1-a2a5-9641bb54660b",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/52f8e553-38b0-4b54-876f-102b284c5a23"
+          "href": "http://backend.example/en/jsonapi/view/view/07078d9b-fc18-44d1-a2a5-9641bb54660b"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": false,
         "dependencies": {
-          "config": ["core.entity_view_mode.node.teaser"],
-          "module": ["node", "user"]
+          "config": [
+            "core.entity_view_mode.node.teaser"
+          ],
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "archive",
         "label": "Archive",
@@ -45,6 +50,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 10,
                   "total_pages": 0,
                   "id": 0,
@@ -317,18 +323,24 @@
     },
     {
       "type": "view--view",
-      "id": "9857b623-b3c9-4482-991e-8bad92fd0e69",
+      "id": "cc9bad86-0f2e-4923-9f57-1519248ff117",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/9857b623-b3c9-4482-991e-8bad92fd0e69"
+          "href": "http://backend.example/en/jsonapi/view/view/cc9bad86-0f2e-4923-9f57-1519248ff117"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "config": ["core.entity_view_mode.node.card", "node.type.article"],
-          "module": ["node", "user"]
+          "config": [
+            "core.entity_view_mode.node.card",
+            "node.type.article"
+          ],
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "articles_aside",
         "label": "Articles aside",
@@ -648,17 +660,20 @@
     },
     {
       "type": "view--view",
-      "id": "7faf1398-fe19-4c9d-9901-ed4810e07ae3",
+      "id": "0880aeea-3ac3-4433-b18d-6e2804f93ec8",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/7faf1398-fe19-4c9d-9901-ed4810e07ae3"
+          "href": "http://backend.example/en/jsonapi/view/view/0880aeea-3ac3-4433-b18d-6e2804f93ec8"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["block_content", "user"]
+          "module": [
+            "block_content",
+            "user"
+          ]
         },
         "drupal_internal__id": "block_content",
         "label": "Content blocks",
@@ -940,6 +955,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 50,
                   "total_pages": null,
                   "id": 0,
@@ -992,18 +1008,6 @@
                   "empty": true,
                   "content": "There are no content blocks available.",
                   "tokenize": false
-                },
-                "block_content_listing_empty": {
-                  "id": "block_content_listing_empty",
-                  "table": "block_content",
-                  "field": "block_content_listing_empty",
-                  "relationship": "none",
-                  "group_type": "group",
-                  "admin_label": "",
-                  "entity_type": "block_content",
-                  "plugin_id": "block_content_listing_empty",
-                  "label": "",
-                  "empty": true
                 }
               },
               "sorts": [],
@@ -1036,9 +1040,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -1082,9 +1084,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -1199,7 +1199,8 @@
                   "summary": "",
                   "empty_table": true,
                   "caption": "",
-                  "description": ""
+                  "description": "",
+                  "class": ""
                 }
               },
               "row": {
@@ -1267,17 +1268,20 @@
     },
     {
       "type": "view--view",
-      "id": "94533b44-99d3-4265-90d5-8fd01767882f",
+      "id": "7222cac9-c194-4122-99f6-10799d7ceafb",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/94533b44-99d3-4265-90d5-8fd01767882f"
+          "href": "http://backend.example/en/jsonapi/view/view/7222cac9-c194-4122-99f6-10799d7ceafb"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["node", "user"]
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "content",
         "label": "Content",
@@ -1486,6 +1490,75 @@
                     }
                   }
                 },
+                "langcode": {
+                  "id": "langcode",
+                  "table": "node_field_data",
+                  "field": "langcode",
+                  "relationship": "none",
+                  "group_type": "group",
+                  "admin_label": "",
+                  "entity_type": "node",
+                  "entity_field": "langcode",
+                  "plugin_id": "field_language",
+                  "label": "Language",
+                  "exclude": false,
+                  "alter": {
+                    "alter_text": false,
+                    "text": "",
+                    "make_link": false,
+                    "path": "",
+                    "absolute": false,
+                    "external": false,
+                    "replace_spaces": false,
+                    "path_case": "none",
+                    "trim_whitespace": false,
+                    "alt": "",
+                    "rel": "",
+                    "link_class": "",
+                    "prefix": "",
+                    "suffix": "",
+                    "target": "",
+                    "nl2br": false,
+                    "max_length": 0,
+                    "word_boundary": true,
+                    "ellipsis": true,
+                    "more_link": false,
+                    "more_link_text": "",
+                    "more_link_path": "",
+                    "strip_tags": false,
+                    "trim": false,
+                    "preserve_tags": "",
+                    "html": false
+                  },
+                  "element_type": "",
+                  "element_class": "",
+                  "element_label_type": "",
+                  "element_label_class": "",
+                  "element_label_colon": true,
+                  "element_wrapper_type": "",
+                  "element_wrapper_class": "",
+                  "element_default_classes": true,
+                  "empty": "",
+                  "hide_empty": false,
+                  "empty_zero": false,
+                  "hide_alter_empty": true,
+                  "click_sort_column": "value",
+                  "type": "language",
+                  "settings": {
+                    "link_to_entity": false,
+                    "native_language": false
+                  },
+                  "group_column": "value",
+                  "group_columns": [],
+                  "group_rows": true,
+                  "delta_limit": 0,
+                  "delta_offset": 0,
+                  "delta_reversed": false,
+                  "delta_first_last": false,
+                  "multi_type": "separator",
+                  "separator": ", ",
+                  "field_api_classes": false
+                },
                 "operations": {
                   "id": "operations",
                   "table": "node",
@@ -1542,6 +1615,7 @@
               "pager": {
                 "type": "full",
                 "options": {
+                  "pagination_heading_level": "h4",
                   "items_per_page": 50,
                   "tags": {
                     "next": "Next ›",
@@ -1612,9 +1686,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -1658,9 +1730,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -1760,9 +1830,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -1905,7 +1973,8 @@
                   "summary": "",
                   "empty_table": true,
                   "caption": "",
-                  "description": ""
+                  "description": "",
+                  "class": ""
                 }
               },
               "row": {
@@ -1984,17 +2053,20 @@
     },
     {
       "type": "view--view",
-      "id": "24d4a5c6-bb64-410c-bc6d-62940154ecde",
+      "id": "ac5a2113-e79e-4b76-a0d6-0f83e70f79fc",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/24d4a5c6-bb64-410c-bc6d-62940154ecde"
+          "href": "http://backend.example/en/jsonapi/view/view/ac5a2113-e79e-4b76-a0d6-0f83e70f79fc"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["node", "user"]
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "content_recent",
         "label": "Recent content",
@@ -2358,10 +2430,10 @@
     },
     {
       "type": "view--view",
-      "id": "713c5ff8-f212-4f22-8549-e0b7392d1d47",
+      "id": "2eb9a77e-56f0-4d6d-9a0a-71c2f5d6d7ad",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/713c5ff8-f212-4f22-8549-e0b7392d1d47"
+          "href": "http://backend.example/en/jsonapi/view/view/2eb9a77e-56f0-4d6d-9a0a-71c2f5d6d7ad"
         }
       },
       "attributes": {
@@ -2373,7 +2445,10 @@
             "node.type.article",
             "system.menu.main"
           ],
-          "module": ["node", "user"]
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "featured_articles",
         "label": "Featured Articles",
@@ -2446,7 +2521,8 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
-                  "items_per_page": 9,
+                  "pagination_heading_level": "h4",
+                  "items_per_page": 12,
                   "total_pages": null,
                   "id": 0,
                   "tags": {
@@ -2609,7 +2685,14 @@
                 }
               },
               "style": {
-                "type": "default"
+                "type": "grid_responsive",
+                "options": {
+                  "uses_fields": false,
+                  "columns": 3,
+                  "cell_min_width": 240,
+                  "grid_gutter": 14,
+                  "alignment": "horizontal"
+                }
               },
               "row": {
                 "type": "entity:node",
@@ -2629,7 +2712,7 @@
                 }
               },
               "relationships": [],
-              "css_class": "grid--3",
+              "css_class": "",
               "header": [],
               "footer": [],
               "display_extenders": []
@@ -2652,7 +2735,7 @@
             "display_plugin": "page",
             "position": 1,
             "display_options": {
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "path": "articles",
               "menu": {
@@ -2682,17 +2765,20 @@
     },
     {
       "type": "view--view",
-      "id": "abae261a-2569-4a82-a3ce-0e22741fd4c9",
+      "id": "226eb05c-07d9-44f3-aa84-17ec524c1b58",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/abae261a-2569-4a82-a3ce-0e22741fd4c9"
+          "href": "http://backend.example/en/jsonapi/view/view/226eb05c-07d9-44f3-aa84-17ec524c1b58"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["file", "user"]
+          "module": [
+            "file",
+            "user"
+          ]
         },
         "drupal_internal__id": "files",
         "label": "Files",
@@ -3172,7 +3258,7 @@
                   "decimal": ".",
                   "separator": ",",
                   "format_plural": true,
-                  "format_plural_string": "1 place\u0003@count places",
+                  "format_plural_string": "@count place\u0003@count places",
                   "prefix": "",
                   "suffix": ""
                 },
@@ -3234,6 +3320,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 50,
                   "total_pages": 0,
                   "id": 0,
@@ -3314,9 +3401,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -3360,9 +3445,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -3406,9 +3489,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -3515,7 +3596,8 @@
                   "summary": "",
                   "empty_table": true,
                   "caption": "",
-                  "description": ""
+                  "description": "",
+                  "class": ""
                 }
               },
               "row": {
@@ -3831,6 +3913,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 10,
                   "total_pages": 0,
                   "id": 0,
@@ -3951,7 +4034,8 @@
                   "summary": "",
                   "empty_table": true,
                   "caption": "",
-                  "description": ""
+                  "description": "",
+                  "class": ""
                 }
               },
               "row": {
@@ -4003,10 +4087,10 @@
     },
     {
       "type": "view--view",
-      "id": "536918cf-f05f-4cfb-8fcb-5c370e7e8ad8",
+      "id": "0977cc42-82d3-4c92-9f3d-e0c3b3bffbb7",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/536918cf-f05f-4cfb-8fcb-5c370e7e8ad8"
+          "href": "http://backend.example/en/jsonapi/view/view/0977cc42-82d3-4c92-9f3d-e0c3b3bffbb7"
         }
       },
       "attributes": {
@@ -4018,7 +4102,10 @@
             "core.entity_view_mode.node.rss",
             "node.type.recipe"
           ],
-          "module": ["node", "user"]
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "frontpage",
         "label": "Frontpage",
@@ -4114,7 +4201,7 @@
                   "admin_label": "",
                   "entity_type": "node",
                   "entity_field": "sticky",
-                  "plugin_id": "boolean",
+                  "plugin_id": "standard",
                   "order": "DESC",
                   "expose": {
                     "label": "",
@@ -4318,12 +4405,13 @@
                 }
               },
               "style": {
-                "type": "default",
+                "type": "grid_responsive",
                 "options": {
-                  "grouping": [],
-                  "row_class": "",
-                  "default_row_class": true,
-                  "uses_fields": false
+                  "uses_fields": false,
+                  "columns": 2,
+                  "cell_min_width": 240,
+                  "grid_gutter": 14,
+                  "alignment": "horizontal"
                 }
               },
               "row": {
@@ -4403,7 +4491,7 @@
                   "view_mode": "rss"
                 }
               },
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "path": "rss.xml",
               "sitename_title": true,
@@ -4432,7 +4520,7 @@
                 "css_class": false,
                 "header": false
               },
-              "css_class": "grid--2",
+              "css_class": "",
               "header": {
                 "area": {
                   "id": "area",
@@ -4450,7 +4538,7 @@
                   "tokenize": false
                 }
               },
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "path": "node"
             },
@@ -4469,18 +4557,23 @@
     },
     {
       "type": "view--view",
-      "id": "fddeb51b-1070-4154-902e-c7522c6ced96",
+      "id": "84599e6d-b22e-4ad7-b5ea-d4bab43b2e34",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/fddeb51b-1070-4154-902e-c7522c6ced96"
+          "href": "http://backend.example/en/jsonapi/view/view/84599e6d-b22e-4ad7-b5ea-d4bab43b2e34"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": false,
         "dependencies": {
-          "config": ["system.menu.main"],
-          "module": ["node", "user"]
+          "config": [
+            "system.menu.main"
+          ],
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "glossary",
         "label": "Glossary",
@@ -4679,6 +4772,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 36,
                   "total_pages": 0,
                   "id": 0,
@@ -4855,7 +4949,8 @@
                   "sticky": false,
                   "summary": "",
                   "order": "asc",
-                  "empty_table": false
+                  "empty_table": false,
+                  "class": ""
                 }
               },
               "row": {
@@ -5028,18 +5123,24 @@
     },
     {
       "type": "view--view",
-      "id": "f6dc8b4b-b65c-446b-9061-dbae539119ef",
+      "id": "e25c6468-3ea4-453b-b14c-67bc75802b8a",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/f6dc8b4b-b65c-446b-9061-dbae539119ef"
+          "href": "http://backend.example/en/jsonapi/view/view/e25c6468-3ea4-453b-b14c-67bc75802b8a"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "config": ["image.style.thumbnail"],
-          "module": ["image", "media", "user"]
+          "config": [
+            "image.style.thumbnail"
+          ],
+          "module": [
+            "image",
+            "media",
+            "user"
+          ]
         },
         "drupal_internal__id": "media",
         "label": "Media",
@@ -5579,6 +5680,7 @@
                 "type": "full",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 50,
                   "total_pages": null,
                   "id": 0,
@@ -5685,9 +5787,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -5731,9 +5831,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -5876,9 +5974,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -5967,7 +6063,8 @@
                   "summary": "",
                   "empty_table": true,
                   "caption": "",
-                  "description": ""
+                  "description": "",
+                  "class": ""
                 }
               },
               "row": {
@@ -6039,10 +6136,10 @@
     },
     {
       "type": "view--view",
-      "id": "004e8227-4b62-4dee-bd14-4beaa1f8cf2e",
+      "id": "b1c74894-5d8c-455c-8179-e30ad92c0246",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/004e8227-4b62-4dee-bd14-4beaa1f8cf2e"
+          "href": "http://backend.example/en/jsonapi/view/view/b1c74894-5d8c-455c-8179-e30ad92c0246"
         }
       },
       "attributes": {
@@ -6053,9 +6150,16 @@
             "core.entity_view_mode.media.media_library",
             "image.style.media_library"
           ],
-          "module": ["image", "media", "media_library", "user"],
+          "module": [
+            "image",
+            "media",
+            "media_library",
+            "user"
+          ],
           "enforced": {
-            "module": ["media_library"]
+            "module": [
+              "media_library"
+            ]
           }
         },
         "drupal_internal__id": "media_library",
@@ -6187,6 +6291,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 24,
                   "total_pages": null,
                   "id": 0,
@@ -6378,9 +6483,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -6424,9 +6527,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -6518,9 +6619,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -7139,9 +7238,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -7474,9 +7571,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -7548,7 +7643,8 @@
                 "type": "table",
                 "options": {
                   "row_class": "media-library-item media-library-item--table js-media-library-item js-click-to-select",
-                  "default_row_class": true
+                  "default_row_class": true,
+                  "class": ""
                 }
               },
               "row": {
@@ -7607,19 +7703,28 @@
     },
     {
       "type": "view--view",
-      "id": "8af8bbb4-d1c3-4adf-9823-978f81b5ec70",
+      "id": "387521ab-5c94-4500-b276-82a9d51ec26c",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/8af8bbb4-d1c3-4adf-9823-978f81b5ec70"
+          "href": "http://backend.example/en/jsonapi/view/view/387521ab-5c94-4500-b276-82a9d51ec26c"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["node", "user"],
+          "config": [
+            "workflows.workflow.editorial"
+          ],
+          "module": [
+            "content_moderation",
+            "node",
+            "user"
+          ],
           "enforced": {
-            "module": ["content_moderation"]
+            "module": [
+              "content_moderation"
+            ]
           }
         },
         "drupal_internal__id": "moderated_content",
@@ -8046,6 +8151,7 @@
                 "type": "full",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 50,
                   "total_pages": null,
                   "id": 0,
@@ -8176,9 +8282,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -8222,9 +8326,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -8271,9 +8373,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": true
                   },
@@ -8318,9 +8418,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -8452,7 +8550,8 @@
                   "summary": "",
                   "empty_table": true,
                   "caption": "",
-                  "description": ""
+                  "description": "",
+                  "class": ""
                 }
               },
               "row": {
@@ -8508,7 +8607,9 @@
                 "user.node_grants:view",
                 "user.permissions"
               ],
-              "tags": []
+              "tags": [
+                "config:workflow_list"
+              ]
             }
           },
           "moderated_content": {
@@ -8531,7 +8632,9 @@
                 "user.node_grants:view",
                 "user.permissions"
               ],
-              "tags": []
+              "tags": [
+                "config:workflow_list"
+              ]
             }
           }
         }
@@ -8539,10 +8642,10 @@
     },
     {
       "type": "view--view",
-      "id": "16ce00e9-d763-4212-8f46-7c70b2b6738a",
+      "id": "493c62b0-5b1f-4508-9d4f-dd949f88e100",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/16ce00e9-d763-4212-8f46-7c70b2b6738a"
+          "href": "http://backend.example/en/jsonapi/view/view/493c62b0-5b1f-4508-9d4f-dd949f88e100"
         }
       },
       "attributes": {
@@ -8555,7 +8658,10 @@
             "node.type.article",
             "node.type.recipe"
           ],
-          "module": ["node", "user"]
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "promoted_items",
         "label": "Promoted Items",
@@ -9011,7 +9117,7 @@
               },
               "css_class": "view-promoted-items--double",
               "display_description": "",
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "displays": {
                 "block_1": "block_1"
@@ -9199,7 +9305,7 @@
               },
               "css_class": "container view-promoted-items--single",
               "display_description": "",
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": []
             },
             "cache_metadata": {
@@ -9217,18 +9323,23 @@
     },
     {
       "type": "view--view",
-      "id": "f6699fdb-ca2e-4ed1-b476-75f372cf7dfb",
+      "id": "d512ac42-4c28-4423-b51a-7270b04294ff",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/f6699fdb-ca2e-4ed1-b476-75f372cf7dfb"
+          "href": "http://backend.example/en/jsonapi/view/view/d512ac42-4c28-4423-b51a-7270b04294ff"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "config": ["taxonomy.vocabulary.tags"],
-          "module": ["taxonomy", "user"]
+          "config": [
+            "taxonomy.vocabulary.tags"
+          ],
+          "module": [
+            "taxonomy",
+            "user"
+          ]
         },
         "drupal_internal__id": "recipe_collections",
         "label": "Recipe Collections",
@@ -9417,16 +9528,13 @@
                 }
               },
               "style": {
-                "type": "grid",
+                "type": "grid_responsive",
                 "options": {
                   "grouping": [],
                   "columns": 4,
-                  "automatic_width": false,
-                  "alignment": "vertical",
-                  "row_class_custom": "",
-                  "row_class_default": true,
-                  "col_class_custom": "",
-                  "col_class_default": true
+                  "cell_min_width": 100,
+                  "grid_gutter": 14,
+                  "alignment": "vertical"
                 }
               },
               "row": {
@@ -9463,13 +9571,16 @@
             "display_plugin": "block",
             "position": 1,
             "display_options": {
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "block_hide_empty": true
             },
             "cache_metadata": {
               "max-age": -1,
-              "contexts": ["languages:language_interface", "user.permissions"],
+              "contexts": [
+                "languages:language_interface",
+                "user.permissions"
+              ],
               "tags": []
             }
           }
@@ -9478,10 +9589,10 @@
     },
     {
       "type": "view--view",
-      "id": "f58a2cf2-9493-4e9a-b971-73f0367a5e1b",
+      "id": "29d34fc5-a41a-4a51-a71a-51786cfdcca5",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/f58a2cf2-9493-4e9a-b971-73f0367a5e1b"
+          "href": "http://backend.example/en/jsonapi/view/view/29d34fc5-a41a-4a51-a71a-51786cfdcca5"
         }
       },
       "attributes": {
@@ -9493,7 +9604,10 @@
             "node.type.recipe",
             "system.menu.main"
           ],
-          "module": ["node", "user"]
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "recipes",
         "label": "Recipes",
@@ -9566,6 +9680,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 12,
                   "total_pages": null,
                   "id": 0,
@@ -9729,7 +9844,14 @@
                 }
               },
               "style": {
-                "type": "default"
+                "type": "grid_responsive",
+                "options": {
+                  "uses_fields": false,
+                  "columns": 4,
+                  "cell_min_width": 240,
+                  "grid_gutter": 14,
+                  "alignment": "horizontal"
+                }
               },
               "row": {
                 "type": "entity:node",
@@ -9749,7 +9871,7 @@
                 }
               },
               "relationships": [],
-              "css_class": "grid--4",
+              "css_class": "",
               "header": [],
               "footer": [],
               "display_extenders": []
@@ -9772,7 +9894,7 @@
             "display_plugin": "page",
             "position": 1,
             "display_options": {
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "path": "recipes",
               "menu": {
@@ -9802,18 +9924,24 @@
     },
     {
       "type": "view--view",
-      "id": "e6fb6b73-7a92-4d0d-8223-321be8c14511",
+      "id": "f97e107b-8027-4309-aad6-9efd9cd0cc9e",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/e6fb6b73-7a92-4d0d-8223-321be8c14511"
+          "href": "http://backend.example/en/jsonapi/view/view/f97e107b-8027-4309-aad6-9efd9cd0cc9e"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "config": ["core.entity_view_mode.node.card", "node.type.recipe"],
-          "module": ["node", "user"]
+          "config": [
+            "core.entity_view_mode.node.card",
+            "node.type.recipe"
+          ],
+          "module": [
+            "node",
+            "user"
+          ]
         },
         "drupal_internal__id": "related_recipes",
         "label": "Related recipes",
@@ -9980,7 +10108,7 @@
                   "relationship": "none",
                   "group_type": "group",
                   "admin_label": "",
-                  "plugin_id": "numeric",
+                  "plugin_id": "entity_target_id",
                   "default_action": "default",
                   "exception": {
                     "value": "all",
@@ -10015,7 +10143,8 @@
                   },
                   "validate_options": [],
                   "break_phrase": true,
-                  "not": false
+                  "not": false,
+                  "target_entity_type_id": "taxonomy_term"
                 }
               },
               "filters": {
@@ -10098,11 +10227,13 @@
                 }
               },
               "style": {
-                "type": "default",
+                "type": "grid_responsive",
                 "options": {
-                  "row_class": "",
-                  "default_row_class": true,
-                  "uses_fields": false
+                  "uses_fields": false,
+                  "columns": 4,
+                  "cell_min_width": 240,
+                  "grid_gutter": 14,
+                  "alignment": "horizontal"
                 }
               },
               "row": {
@@ -10123,7 +10254,7 @@
                 }
               },
               "relationships": [],
-              "css_class": "grid--4",
+              "css_class": "",
               "header": [],
               "footer": [],
               "display_extenders": []
@@ -10167,18 +10298,25 @@
     },
     {
       "type": "view--view",
-      "id": "62ec9d8a-c647-4d04-8bfc-75134254f314",
+      "id": "f5581bee-304e-400f-9890-085ba193ff49",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/62ec9d8a-c647-4d04-8bfc-75134254f314"
+          "href": "http://backend.example/en/jsonapi/view/view/f5581bee-304e-400f-9890-085ba193ff49"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "config": ["core.entity_view_mode.node.card"],
-          "module": ["node", "taxonomy", "user"]
+          "config": [
+            "core.entity_view_mode.node.card",
+            "core.entity_view_mode.node.rss"
+          ],
+          "module": [
+            "node",
+            "taxonomy",
+            "user"
+          ]
         },
         "drupal_internal__id": "taxonomy_term",
         "label": "Taxonomy term",
@@ -10199,6 +10337,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 12,
                   "total_pages": 0,
                   "id": 0,
@@ -10417,12 +10556,13 @@
                 }
               },
               "style": {
-                "type": "default",
+                "type": "grid_responsive",
                 "options": {
-                  "grouping": [],
-                  "row_class": "",
-                  "default_row_class": true,
-                  "uses_fields": false
+                  "uses_fields": false,
+                  "columns": 4,
+                  "cell_min_width": 240,
+                  "grid_gutter": 14,
+                  "alignment": "horizontal"
                 }
               },
               "row": {
@@ -10443,7 +10583,7 @@
                 }
               },
               "relationships": [],
-              "css_class": "grid--4",
+              "css_class": "",
               "link_display": "page_1",
               "link_url": "",
               "header": {
@@ -10503,14 +10643,14 @@
                 "type": "node_rss",
                 "options": {
                   "relationship": "none",
-                  "view_mode": "default"
+                  "view_mode": "rss"
                 }
               },
               "query": {
                 "type": "views_query",
                 "options": []
               },
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "path": "taxonomy/term/%/feed",
               "displays": {
@@ -10539,7 +10679,7 @@
                 "type": "views_query",
                 "options": []
               },
-              "rendering_language": "***LANGUAGE_language_interface***",
+              "rendering_language": "***LANGUAGE_language_content***",
               "display_extenders": [],
               "path": "taxonomy/term/%"
             },
@@ -10560,17 +10700,19 @@
     },
     {
       "type": "view--view",
-      "id": "0ea188ab-2981-4908-89e5-60913b3f2e54",
+      "id": "62ed7fa0-308a-4d48-ac6c-38aa6c9b7d77",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/0ea188ab-2981-4908-89e5-60913b3f2e54"
+          "href": "http://backend.example/en/jsonapi/view/view/62ed7fa0-308a-4d48-ac6c-38aa6c9b7d77"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["user"]
+          "module": [
+            "user"
+          ]
         },
         "drupal_internal__id": "user_admin_people",
         "label": "People",
@@ -11048,6 +11190,7 @@
                 "type": "full",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 50,
                   "total_pages": 0,
                   "id": 0,
@@ -11150,9 +11293,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -11200,9 +11341,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": true,
@@ -11255,9 +11394,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -11301,9 +11438,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -11502,7 +11637,8 @@
                   "override": true,
                   "sticky": false,
                   "summary": "",
-                  "empty_table": true
+                  "empty_table": true,
+                  "class": ""
                 }
               },
               "row": {
@@ -11588,17 +11724,20 @@
     },
     {
       "type": "view--view",
-      "id": "f278a0f9-740d-4e2a-ae1b-f9a32d70f4fa",
+      "id": "45c89bb1-20a5-4b87-8238-ce886035eb8e",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/f278a0f9-740d-4e2a-ae1b-f9a32d70f4fa"
+          "href": "http://backend.example/en/jsonapi/view/view/45c89bb1-20a5-4b87-8238-ce886035eb8e"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["dblog", "user"]
+          "module": [
+            "dblog",
+            "user"
+          ]
         },
         "drupal_internal__id": "watchdog",
         "label": "Watchdog",
@@ -12051,6 +12190,7 @@
                 "type": "mini",
                 "options": {
                   "offset": 0,
+                  "pagination_heading_level": "h4",
                   "items_per_page": 50,
                   "total_pages": null,
                   "id": 0,
@@ -12149,9 +12289,7 @@
                     "remember": false,
                     "multiple": true,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -12194,9 +12332,7 @@
                     "remember": false,
                     "multiple": true,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     },
                     "reduce": false
                   },
@@ -12305,7 +12441,8 @@
                   "summary": "",
                   "empty_table": false,
                   "caption": "",
-                  "description": ""
+                  "description": "",
+                  "class": ""
                 }
               },
               "row": {
@@ -12376,17 +12513,19 @@
     },
     {
       "type": "view--view",
-      "id": "c8838db5-7314-4d1c-b874-820337c01fd4",
+      "id": "7374c221-d409-4a18-bd26-322f57a3e067",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/c8838db5-7314-4d1c-b874-820337c01fd4"
+          "href": "http://backend.example/en/jsonapi/view/view/7374c221-d409-4a18-bd26-322f57a3e067"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["user"]
+          "module": [
+            "user"
+          ]
         },
         "drupal_internal__id": "who_s_new",
         "label": "Who's new",
@@ -12615,17 +12754,19 @@
     },
     {
       "type": "view--view",
-      "id": "b1d595a9-85fd-40ec-8ed8-20cb6f7273e8",
+      "id": "f152b5f8-2720-4b82-a7d9-9e908eab4e9c",
       "links": {
         "self": {
-          "href": "http://127.0.0.1:8888/en/jsonapi/view/view/b1d595a9-85fd-40ec-8ed8-20cb6f7273e8"
+          "href": "http://backend.example/en/jsonapi/view/view/f152b5f8-2720-4b82-a7d9-9e908eab4e9c"
         }
       },
       "attributes": {
         "langcode": "en",
         "status": true,
         "dependencies": {
-          "module": ["user"]
+          "module": [
+            "user"
+          ]
         },
         "drupal_internal__id": "who_s_online",
         "label": "Who's online block",
@@ -12792,9 +12933,7 @@
                     "remember": false,
                     "multiple": false,
                     "remember_roles": {
-                      "authenticated": "authenticated",
-                      "anonymous": "0",
-                      "administrator": "0"
+                      "authenticated": "authenticated"
                     }
                   },
                   "is_grouped": false,
@@ -12889,7 +13028,7 @@
   ],
   "links": {
     "self": {
-      "href": "http://127.0.0.1:8888/en/jsonapi/view/view?page%5Blimit%5D=100"
+      "href": "http://backend.example/en/jsonapi/view/view?page%5Blimit%5D=100"
     }
   }
 }

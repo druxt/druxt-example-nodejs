@@ -1,0 +1,18 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=taxonomy_term&filter%5Bbundle%5D=tags"
+    }
+  }
+}

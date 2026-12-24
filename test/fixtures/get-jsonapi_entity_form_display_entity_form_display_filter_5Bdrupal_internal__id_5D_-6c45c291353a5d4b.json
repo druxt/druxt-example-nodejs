@@ -1,0 +1,85 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_form_display--entity_form_display",
+      "id": "8959a1ab-f172-4842-a564-8a045ee7e80a",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_form_display/entity_form_display/8959a1ab-f172-4842-a564-8a045ee7e80a"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "block_content.type.basic",
+            "field.field.block_content.basic.field_body"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.basic.default",
+        "targetEntityType": "block_content",
+        "bundle": "basic",
+        "mode": "default",
+        "content": {
+          "field_body": {
+            "type": "text_textarea",
+            "weight": -4,
+            "region": "content",
+            "settings": {
+              "rows": 9,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "info": {
+            "type": "string_textfield",
+            "weight": -5,
+            "region": "content",
+            "settings": {
+              "size": 60,
+              "placeholder": ""
+            },
+            "third_party_settings": []
+          },
+          "langcode": {
+            "type": "language_select",
+            "weight": 2,
+            "region": "content",
+            "settings": {
+              "include_locked": true
+            },
+            "third_party_settings": []
+          },
+          "translation": {
+            "weight": 10,
+            "region": "content",
+            "settings": [],
+            "third_party_settings": []
+          }
+        },
+        "hidden": {
+          "moderation_state": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_form_display/entity_form_display?filter%5Bdrupal_internal__id%5D=block_content.basic.default"
+    }
+  }
+}

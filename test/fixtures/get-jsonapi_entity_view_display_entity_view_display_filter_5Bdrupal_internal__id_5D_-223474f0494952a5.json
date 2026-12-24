@@ -1,0 +1,57 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "d39eb965-d919-41c8-aea4-2be4f639df12",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/d39eb965-d919-41c8-aea4-2be4f639df12"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "taxonomy.vocabulary.recipe_category"
+          ],
+          "module": [
+            "text"
+          ]
+        },
+        "drupal_internal__id": "taxonomy_term.recipe_category.default",
+        "targetEntityType": "taxonomy_term",
+        "bundle": "recipe_category",
+        "mode": "default",
+        "content": {
+          "description": {
+            "type": "text_default",
+            "label": "hidden",
+            "settings": [],
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "langcode": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=taxonomy_term.recipe_category.default"
+    }
+  }
+}

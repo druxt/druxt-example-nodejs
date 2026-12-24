@@ -1,0 +1,242 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_storage_config--field_storage_config",
+      "id": "358d6797-ddab-4537-a840-64b46a42e2dc",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_storage_config/field_storage_config/358d6797-ddab-4537-a840-64b46a42e2dc"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "module": [
+            "block_content",
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.field_body",
+        "field_name": "field_body",
+        "entity_type": "block_content",
+        "field_storage_config_type": "text_long",
+        "settings": [],
+        "module": "text",
+        "locked": false,
+        "cardinality": 1,
+        "translatable": true,
+        "indexes": [],
+        "persist_with_no_fields": true,
+        "custom_storage": false
+      }
+    },
+    {
+      "type": "field_storage_config--field_storage_config",
+      "id": "e417fd5e-86da-4a8d-8775-442e73bd614e",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_storage_config/field_storage_config/e417fd5e-86da-4a8d-8775-442e73bd614e"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "module": [
+            "block_content",
+            "link"
+          ]
+        },
+        "drupal_internal__id": "block_content.field_content_link",
+        "field_name": "field_content_link",
+        "entity_type": "block_content",
+        "field_storage_config_type": "link",
+        "settings": [],
+        "module": "link",
+        "locked": false,
+        "cardinality": 1,
+        "translatable": true,
+        "indexes": [],
+        "persist_with_no_fields": false,
+        "custom_storage": false
+      }
+    },
+    {
+      "type": "field_storage_config--field_storage_config",
+      "id": "53da4fc7-3812-4fc8-b61c-9c1e6990a8d1",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_storage_config/field_storage_config/53da4fc7-3812-4fc8-b61c-9c1e6990a8d1"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "module": [
+            "block_content",
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.field_copyright",
+        "field_name": "field_copyright",
+        "entity_type": "block_content",
+        "field_storage_config_type": "text_long",
+        "settings": [],
+        "module": "text",
+        "locked": false,
+        "cardinality": 1,
+        "translatable": true,
+        "indexes": [],
+        "persist_with_no_fields": false,
+        "custom_storage": false
+      }
+    },
+    {
+      "type": "field_storage_config--field_storage_config",
+      "id": "8aa58ee5-c859-4303-a38d-40a176102553",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_storage_config/field_storage_config/8aa58ee5-c859-4303-a38d-40a176102553"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "module": [
+            "block_content",
+            "text"
+          ]
+        },
+        "drupal_internal__id": "block_content.field_disclaimer",
+        "field_name": "field_disclaimer",
+        "entity_type": "block_content",
+        "field_storage_config_type": "text_long",
+        "settings": [],
+        "module": "text",
+        "locked": false,
+        "cardinality": 1,
+        "translatable": true,
+        "indexes": [],
+        "persist_with_no_fields": false,
+        "custom_storage": false
+      }
+    },
+    {
+      "type": "field_storage_config--field_storage_config",
+      "id": "bd722a4a-30c2-4852-a004-e33385ba3ae2",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_storage_config/field_storage_config/bd722a4a-30c2-4852-a004-e33385ba3ae2"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "module": [
+            "block_content",
+            "media"
+          ]
+        },
+        "drupal_internal__id": "block_content.field_media_image",
+        "field_name": "field_media_image",
+        "entity_type": "block_content",
+        "field_storage_config_type": "entity_reference",
+        "settings": {
+          "target_type": "media"
+        },
+        "module": "core",
+        "locked": false,
+        "cardinality": 1,
+        "translatable": true,
+        "indexes": [],
+        "persist_with_no_fields": false,
+        "custom_storage": false
+      }
+    },
+    {
+      "type": "field_storage_config--field_storage_config",
+      "id": "8dfda51a-8e83-4724-801e-2980e002b67b",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_storage_config/field_storage_config/8dfda51a-8e83-4724-801e-2980e002b67b"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "module": [
+            "block_content"
+          ]
+        },
+        "drupal_internal__id": "block_content.field_summary",
+        "field_name": "field_summary",
+        "entity_type": "block_content",
+        "field_storage_config_type": "string_long",
+        "settings": {
+          "case_sensitive": false
+        },
+        "module": "core",
+        "locked": false,
+        "cardinality": 1,
+        "translatable": true,
+        "indexes": [],
+        "persist_with_no_fields": false,
+        "custom_storage": false
+      }
+    },
+    {
+      "type": "field_storage_config--field_storage_config",
+      "id": "da6b515b-0a0e-45a1-80e7-41362216d1cd",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_storage_config/field_storage_config/da6b515b-0a0e-45a1-80e7-41362216d1cd"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "module": [
+            "block_content"
+          ]
+        },
+        "drupal_internal__id": "block_content.field_title",
+        "field_name": "field_title",
+        "entity_type": "block_content",
+        "field_storage_config_type": "string",
+        "settings": {
+          "max_length": 255,
+          "case_sensitive": false,
+          "is_ascii": false
+        },
+        "module": "core",
+        "locked": false,
+        "cardinality": 1,
+        "translatable": true,
+        "indexes": [],
+        "persist_with_no_fields": false,
+        "custom_storage": false
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_storage_config/field_storage_config?filter%5Bentity_type%5D=block_content"
+    }
+  }
+}

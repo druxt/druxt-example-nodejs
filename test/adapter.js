@@ -73,14 +73,18 @@ const fixtureName = (method, url) => {
  *
  * @param {object} [options] - Adapter options.
  * @param {boolean} [options.strict=true] - When true, an unmatched request
- *   fails the test instead of returning a bare 404.
+ *   rejects instead of returning a bare 404. Druxt catches some rejections
+ *   and carries on, so each one is also listed in `misses`.
  *
- * @returns {object} An axios instance (callable, as DruxtClient expects).
+ * @returns {{ axios: object, misses: string[] }} An axios instance
+ *   (callable, as DruxtClient expects), and the unmatched requests so far.
  */
 const createFixtureAxios = ({ strict = true } = {}) => {
   const manifest = JSON.parse(
     fs.readFileSync(path.join(FIXTURES_DIR, 'manifest.json'), 'utf8'),
   )
+
+  const misses = []
 
   const adapter = (config) => {
     const url = normalize(config.url, config.baseURL)
@@ -90,6 +94,7 @@ const createFixtureAxios = ({ strict = true } = {}) => {
     const file = manifest[key]
     if (!file) {
       if (strict) {
+        misses.push(key)
         return Promise.reject(
           new Error(
             `No fixture recorded for ${key}. Run 'node test/record.js' against a live backend to add it.`,
@@ -117,7 +122,7 @@ const createFixtureAxios = ({ strict = true } = {}) => {
     })
   }
 
-  return axios.create({ adapter })
+  return { axios: axios.create({ adapter }), misses }
 }
 
 module.exports = { FIXTURES_DIR, createFixtureAxios, fixtureName, normalize }

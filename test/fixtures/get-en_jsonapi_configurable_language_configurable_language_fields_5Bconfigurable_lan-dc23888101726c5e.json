@@ -1,0 +1,67 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "configurable_language--configurable_language",
+      "id": "3383fcef-b7bb-4b5a-9b43-7d7013ac094a",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/configurable_language/configurable_language/3383fcef-b7bb-4b5a-9b43-7d7013ac094a"
+        }
+      },
+      "attributes": {
+        "drupal_internal__id": "en"
+      }
+    },
+    {
+      "type": "configurable_language--configurable_language",
+      "id": "d9bf49e1-3ff6-4601-9741-08dcd3d59090",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/configurable_language/configurable_language/d9bf49e1-3ff6-4601-9741-08dcd3d59090"
+        }
+      },
+      "attributes": {
+        "drupal_internal__id": "es"
+      }
+    },
+    {
+      "type": "configurable_language--configurable_language",
+      "id": "73e735ea-ebcd-49b2-985b-8e277fdaeddb",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/configurable_language/configurable_language/73e735ea-ebcd-49b2-985b-8e277fdaeddb"
+        }
+      },
+      "attributes": {
+        "drupal_internal__id": "und"
+      }
+    },
+    {
+      "type": "configurable_language--configurable_language",
+      "id": "d0b5f626-0f49-43b0-a1a8-a4a9e782e829",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/configurable_language/configurable_language/d0b5f626-0f49-43b0-a1a8-a4a9e782e829"
+        }
+      },
+      "attributes": {
+        "drupal_internal__id": "zxx"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/en/jsonapi/configurable_language/configurable_language?fields%5Bconfigurable_language--configurable_language%5D=drupal_internal__id"
+    }
+  }
+}

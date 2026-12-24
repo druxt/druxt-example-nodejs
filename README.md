@@ -68,7 +68,7 @@ npm test
 
 This runs two suites. Jest replays the responses recorded in `test/fixtures`, with no server. `test/smoke.spec.mjs` then runs each command through `npm run dev`'s script, against the mock over HTTP.
 
-`node test/record.js` records the fixtures again from the Drupal that `DRUXT_BASE_URL` names.
+`node test/record.js` replaces the fixtures with fresh responses from the Drupal that `DRUXT_BASE_URL` names. It saves content and configuration as they are, so use a demo site, not one with anything private in it. The recordings here come from the Umami mock.
 
 ## Licence
 

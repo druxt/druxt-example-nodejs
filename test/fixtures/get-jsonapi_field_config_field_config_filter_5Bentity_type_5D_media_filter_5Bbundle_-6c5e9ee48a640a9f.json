@@ -1,0 +1,60 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_config--field_config",
+      "id": "50f8b5bb-287c-4f4d-9286-f2b87a4df382",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/50f8b5bb-287c-4f4d-9286-f2b87a4df382"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.media.field_media_video_file",
+            "media.type.video"
+          ],
+          "module": [
+            "file"
+          ]
+        },
+        "drupal_internal__id": "media.video.field_media_video_file",
+        "field_name": "field_media_video_file",
+        "entity_type": "media",
+        "bundle": "video",
+        "label": "Video file",
+        "description": "",
+        "required": true,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": {
+          "handler": "default:file",
+          "handler_settings": [],
+          "file_directory": "[date:custom:Y]-[date:custom:m]",
+          "file_extensions": "mp4",
+          "max_filesize": "",
+          "description_field": false
+        },
+        "field_type": "file"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=media&filter%5Bbundle%5D=video"
+    }
+  }
+}

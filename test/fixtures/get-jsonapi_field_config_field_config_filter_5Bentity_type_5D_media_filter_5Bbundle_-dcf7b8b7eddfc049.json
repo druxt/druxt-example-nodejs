@@ -1,0 +1,50 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "field_config--field_config",
+      "id": "81c6be37-722c-476b-8c63-4ca119594e78",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/field_config/field_config/81c6be37-722c-476b-8c63-4ca119594e78"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.storage.media.field_media_oembed_video",
+            "media.type.remote_video"
+          ]
+        },
+        "drupal_internal__id": "media.remote_video.field_media_oembed_video",
+        "field_name": "field_media_oembed_video",
+        "entity_type": "media",
+        "bundle": "remote_video",
+        "label": "Video URL",
+        "description": "",
+        "required": true,
+        "translatable": true,
+        "default_value": [],
+        "default_value_callback": "",
+        "settings": [],
+        "field_type": "string"
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/field_config/field_config?filter%5Bentity_type%5D=media&filter%5Bbundle%5D=remote_video"
+    }
+  }
+}

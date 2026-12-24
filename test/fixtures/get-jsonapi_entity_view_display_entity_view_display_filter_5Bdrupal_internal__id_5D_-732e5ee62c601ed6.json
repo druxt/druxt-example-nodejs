@@ -1,0 +1,68 @@
+{
+  "jsonapi": {
+    "version": "1.1",
+    "meta": {
+      "links": {
+        "self": {
+          "href": "https://jsonapi.org/format/1.1/"
+        }
+      }
+    }
+  },
+  "data": [
+    {
+      "type": "entity_view_display--entity_view_display",
+      "id": "4d79dfec-2961-42c3-9909-e89cf97d8a46",
+      "links": {
+        "self": {
+          "href": "http://backend.example/en/jsonapi/entity_view_display/entity_view_display/4d79dfec-2961-42c3-9909-e89cf97d8a46"
+        }
+      },
+      "attributes": {
+        "langcode": "en",
+        "status": true,
+        "dependencies": {
+          "config": [
+            "field.field.media.remote_video.field_media_oembed_video",
+            "media.type.remote_video"
+          ],
+          "module": [
+            "media"
+          ]
+        },
+        "drupal_internal__id": "media.remote_video.default",
+        "targetEntityType": "media",
+        "bundle": "remote_video",
+        "mode": "default",
+        "content": {
+          "field_media_oembed_video": {
+            "type": "oembed",
+            "label": "hidden",
+            "settings": {
+              "max_width": 0,
+              "max_height": 0,
+              "loading": {
+                "attribute": "lazy"
+              }
+            },
+            "third_party_settings": [],
+            "weight": 0,
+            "region": "content"
+          }
+        },
+        "hidden": {
+          "created": true,
+          "langcode": true,
+          "name": true,
+          "thumbnail": true,
+          "uid": true
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": {
+      "href": "http://backend.example/jsonapi/entity_view_display/entity_view_display?filter%5Bdrupal_internal__id%5D=media.remote_video.default"
+    }
+  }
+}
