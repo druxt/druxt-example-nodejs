@@ -51,7 +51,8 @@ const parseArgs = (argv = []) => {
     }
 
     if (arg.startsWith('--')) {
-      const [name, inline] = arg.slice(2).split('=')
+      // The value is all that follows the first =, which it may hold more of.
+      const [, name, inline] = /^--([^=]*)(?:=(.*))?$/s.exec(arg)
       const opt = Object.values(OPTIONS).find((o) => o.long === name)
       if (!opt) throw new Error(`Unknown option '--${name}'.`)
 

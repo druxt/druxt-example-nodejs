@@ -8,8 +8,11 @@
  * With none, it lists the resource types.
  */
 import { spawn } from 'node:child_process'
+import { createRequire } from 'node:module'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+
+const { parseArgs } = createRequire(import.meta.url)('../src/args.js')
 
 const BIN = resolve(
   dirname(fileURLToPath(import.meta.url)),
@@ -23,9 +26,15 @@ const BIN = resolve(
  * @param {Record<string, string | undefined>} env - The environment.
  * @returns {boolean} True when one is named.
  */
-export const namesDrupal = (argv, env) =>
-  Boolean(String(env.DRUXT_BASE_URL || '').trim()) ||
-  argv.some((arg) => /^(?:-b|--baseUrl)(?:=|$)/.test(arg))
+export const namesDrupal = (argv, env) => {
+  if (String(env.DRUXT_BASE_URL || '').trim()) return true
+  try {
+    return Boolean(parseArgs(argv).options.baseUrl)
+  } catch {
+    // druxt-inspect reports what is wrong with the arguments.
+    return false
+  }
+}
 
 /**
  * Starts the Umami mock.

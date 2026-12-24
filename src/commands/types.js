@@ -41,9 +41,10 @@ const types = async ({ druxt }) => {
  * @returns {string} The human-readable output.
  */
 const renderTypes = (data) => {
-  const width = Math.max(...data.map((o) => o.type.length))
+  const heading = 'RESOURCE TYPE'
+  const width = Math.max(heading.length, ...data.map((o) => o.type.length))
   return [
-    `${'RESOURCE TYPE'.padEnd(width)}  ENDPOINT`,
+    `${heading.padEnd(width)}  ENDPOINT`,
     `${'-'.repeat(width)}  ${'-'.repeat(8)}`,
     ...data.map((o) => `${o.type.padEnd(width)}  ${o.href}`),
     '',

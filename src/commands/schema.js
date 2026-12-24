@@ -28,7 +28,7 @@ const schema = async (
   resourceType,
   { mode = 'default' } = {},
 ) => {
-  if (!/^[a-z_]+--[a-z_]+$/i.test(resourceType || '')) {
+  if (!/^[a-z0-9_]+--[a-z0-9_]+$/i.test(resourceType || '')) {
     throw new Error(
       `Invalid resource type '${resourceType}'. Expected the format 'entityType--bundle', e.g. 'node--recipe'.`,
     )

@@ -18,6 +18,16 @@ const pascalCase = (value) =>
     .join('')
 
 /**
+ * Makes text safe to put in an HTML comment, which it could otherwise end.
+ *
+ * @param {string} value - The text, such as a field's label.
+ *
+ * @returns {string} The text with no angle bracket and no double hyphen.
+ */
+const commentText = (value) =>
+  String(value).replace(/[<>]/g, '').replace(/-{2,}/g, '-')
+
+/**
  * Builds a wrapper stub's file contents from a view schema.
  *
  * @param {object} schema - A Druxt view schema
@@ -34,7 +44,7 @@ const buildStub = (schema) => {
     .map((field) => {
       const label = (field.label || {}).text || field.id
       const type = field.type || 'unknown'
-      return `      <!-- ${label} (${type}) -->\n      <slot name="${field.id}" />`
+      return `      <!-- ${commentText(label)} (${commentText(type)}) -->\n      <slot name="${field.id}" />`
     })
     .join('\n')
 
