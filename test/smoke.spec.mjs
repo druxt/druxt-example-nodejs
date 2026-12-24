@@ -32,6 +32,9 @@ test('a Drupal is named by the variable or by the option', () => {
     true,
   )
   assert.equal(namesDrupal(['-b=https://cms.example.com'], {}), true)
+  // After --, it is an argument and not the option.
+  assert.equal(namesDrupal(['types', '--', '--baseUrl'], {}), false)
+  assert.equal(namesDrupal(['--nope'], {}), false)
 })
 
 test('with no arguments, it lists the resource types', async () => {

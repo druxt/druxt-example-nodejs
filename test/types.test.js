@@ -32,4 +32,13 @@ describe('types command', () => {
     expect(out).toContain('node--recipe')
     expect(out).toMatch(/\d+ resource types/)
   })
+
+  test('table render copes with no types, and with short ones', () => {
+    expect(renderTypes([])).toContain('0 resource types')
+    const [header, rule, row] = renderTypes([
+      { type: 'a--b', href: '/x' },
+    ]).split('\n')
+    expect(header.indexOf('ENDPOINT')).toBe(row.indexOf('/x'))
+    expect(rule.lastIndexOf(' ') + 1).toBe(row.indexOf('/x'))
+  })
 })

@@ -35,6 +35,13 @@ describe('parseArgs', () => {
     ).toBe('http://127.0.0.1:8888')
   })
 
+  test('keeps every = after the first in a value', () => {
+    expect(parseArgs(['--output=components/a=b', 'stubs']).options.output).toBe(
+      'components/a=b',
+    )
+    expect(parseArgs(['--baseUrl=', 'types']).options.baseUrl).toBe('')
+  })
+
   test('parses short options, grouping and attached values', () => {
     expect(parseArgs(['-Vh']).options).toEqual({ version: true, help: true })
     expect(parseArgs(['-l', '5', 'sample']).options.limit).toBe('5')

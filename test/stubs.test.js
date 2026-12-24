@@ -1,6 +1,6 @@
 'use strict'
 
-const { renderStubs, stubs } = require('../src/commands/stubs')
+const { buildStub, renderStubs, stubs } = require('../src/commands/stubs')
 const { clients } = require('./setup')
 
 describe('stubs command', () => {
@@ -31,5 +31,18 @@ describe('stubs command', () => {
     ).rejects.toThrow(
       "No 'nope' view schema for node--recipe. Available modes:",
     )
+  })
+
+  test('a label cannot end the comment it is written in', () => {
+    const contents = buildStub({
+      id: 'node--recipe--default--view',
+      config: { entityType: 'node', bundle: 'recipe', mode: 'default' },
+      fields: [
+        { id: 'field_a', label: { text: 'Prep --> cook <b>' }, type: 'x--!>' },
+      ],
+    })
+    expect(contents).toContain('<!-- Prep - cook b (x-!) -->')
+    expect(contents).toContain('<slot name="field_a" />')
+    expect(contents.match(/-->/g)).toHaveLength(1)
   })
 })

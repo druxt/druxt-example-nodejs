@@ -44,6 +44,11 @@ describe('schema command', () => {
     expect(out).toContain('"id": "node--recipe--default--view"')
   })
 
+  test('takes a machine name with a digit in it', async () => {
+    const data = await schema(clients, 'node--recipe2')
+    expect(data.available).toEqual([])
+  })
+
   test('rejects malformed resource types', async () => {
     await expect(schema(clients, 'recipe')).rejects.toThrow(
       'Invalid resource type',
