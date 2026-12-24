@@ -1,0 +1,30 @@
+{
+  "name": "druxt-example-nodejs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A CLI that inspects a Drupal JSON:API backend with Druxt's clients in plain Node.js: resource types, schemas, entity samples, views and Vue component stubs.",
+  "license": "MIT",
+  "packageManager": "npm@10.9.9",
+  "bin": {
+    "druxt-inspect": "bin/druxt-inspect.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "jest --config jest.config.js && node --test test/smoke.spec.mjs",
+    "lint:private": "node scripts/lint-private-refs.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.23.0",
+    "druxt": "^0.26.0",
+    "druxt-schema": "^0.13.0"
+  },
+  "devDependencies": {
+    "decoupled-drupal-mock": "1.0.0-alpha.5",
+    "decoupled-drupal-mock-umami": "1.0.0-alpha.5",
+    "jest": "29.7.0"
+  }
+}
