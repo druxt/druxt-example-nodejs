@@ -23,8 +23,8 @@
     "druxt-schema": "^0.13.0"
   },
   "devDependencies": {
-    "decoupled-drupal-mock": "1.0.0-alpha.5",
-    "decoupled-drupal-mock-umami": "1.0.0-alpha.5",
+    "decoupled-drupal-mock": "1.0.0-alpha.6",
+    "decoupled-drupal-mock-umami": "1.0.0-alpha.6",
     "jest": "29.7.0"
   }
 }
