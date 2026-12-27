@@ -2,12 +2,15 @@
 // HTTP server answers, where the Jest suite replays recorded files.
 import assert from 'node:assert/strict'
 import { execFile } from 'node:child_process'
+import { existsSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
+import { PassThrough } from 'node:stream'
 import { promisify } from 'node:util'
 
 import { namesDrupal } from '../scripts/dev.mjs'
+import { STEPS, read, tour } from '../scripts/tour.mjs'
 
 const DEV = resolve(
   dirname(fileURLToPath(import.meta.url)),
@@ -37,8 +40,54 @@ test('a Drupal is named by the variable or by the option', () => {
   assert.equal(namesDrupal(['--nope'], {}), false)
 })
 
-test('with no arguments, it lists the resource types', async () => {
+test('with no arguments and nobody to type, it shows the steps and runs the first', async () => {
   const out = await inspect()
+  for (const { command } of STEPS) {
+    assert.ok(out.includes(`npm run dev -- ${command}\n`), command)
+  }
+  assert.match(out, /^3 of node--recipe/m)
+})
+
+test('every step of the tour works', async () => {
+  for (const { command, code } of STEPS) {
+    assert.ok(existsSync(resolve(dirname(DEV), '..', code)), code)
+    assert.ok(await inspect(...command.split(' ')), command)
+  }
+})
+
+test('the tour reads a step, a command and a whole command line', () => {
+  assert.deepEqual(read('', 0), { step: 0 })
+  assert.deepEqual(read(' 3 ', 0), { step: 2 })
+  assert.deepEqual(read('q', 0), { quit: true })
+  assert.deepEqual(read('', STEPS.length), { args: ['--help'] })
+  assert.deepEqual(read('help', 0), { args: ['--help'] })
+  assert.deepEqual(read('9', 0), { args: ['9'] })
+  assert.deepEqual(read('npm run dev -- sample  node--page', 0), {
+    args: ['sample', 'node--page'],
+  })
+})
+
+test('the tour goes step by step, and keeps its place after a mistake', async () => {
+  const input = Object.assign(new PassThrough(), { isTTY: true })
+  const output = new PassThrough()
+  const ran = []
+  input.end('\nnope\n\nviews\n')
+  const code = await tour(
+    async (args) => {
+      ran.push(args.join(' '))
+      return args[0] === 'nope' ? 1 : 0
+    },
+    { input, output },
+  )
+  assert.equal(code, 0)
+  assert.deepEqual(ran, [STEPS[0].command, 'nope', STEPS[1].command, 'views'])
+  const out = String(output.read())
+  assert.ok(out.includes(STEPS[0].after))
+  assert.match(out, /for step 3/)
+})
+
+test('types lists the resource types', async () => {
+  const out = await inspect('types')
   assert.match(out, /^node--recipe\s+\/en\/jsonapi\/node\/recipe$/m)
   assert.match(out, /^node--article\s/m)
 })

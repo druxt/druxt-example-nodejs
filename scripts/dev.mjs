@@ -5,12 +5,15 @@
  * With neither, this starts decoupled-drupal-mock's Umami preset on a free
  * port of this machine, runs the command against it and stops it after.
  * Arguments go to druxt-inspect: `npm run dev -- schema node--recipe`.
- * With none, it lists the resource types.
+ * With none, the recording has a tour: see tour.mjs. A Drupal of your own has
+ * different content, so it gets the list of resource types.
  */
 import { spawn } from 'node:child_process'
 import { createRequire } from 'node:module'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+
+import { tour } from './tour.mjs'
 
 const { parseArgs } = createRequire(import.meta.url)('../src/args.js')
 
@@ -54,13 +57,14 @@ const mock = async () => {
  *
  * @param {string[]} argv - Its arguments.
  * @param {Record<string, string | undefined>} env - Its environment.
+ * @param {import('node:child_process').StdioOptions} [stdio] - Its terminal.
  * @returns {Promise<number>} Its exit code.
  */
-const inspect = (argv, env) =>
+const inspect = (argv, env, stdio = 'inherit') =>
   new Promise((done) => {
     const child = spawn(process.execPath, [BIN, ...argv], {
       env,
-      stdio: 'inherit',
+      stdio,
     })
     child.on('error', () => done(1))
     child.on('exit', (code) => done(code === null ? 1 : code))
@@ -68,12 +72,18 @@ const inspect = (argv, env) =>
 
 const main = async () => {
   const argv = process.argv.slice(2)
-  const args = argv.length ? argv : ['types']
-  if (namesDrupal(args, process.env)) return inspect(args, process.env)
+  if (namesDrupal(argv, process.env)) {
+    return inspect(argv.length ? argv : ['types'], process.env)
+  }
 
   const drupal = await mock()
   try {
-    return await inspect(args, { ...process.env, DRUXT_BASE_URL: drupal.url })
+    const env = { ...process.env, DRUXT_BASE_URL: drupal.url }
+    if (argv.length) return await inspect(argv, env)
+    // The tour reads the keyboard, so the command it runs doesn't.
+    return await tour((args) =>
+      inspect(args, env, ['ignore', 'inherit', 'inherit']),
+    )
   } finally {
     await drupal.close()
   }
