@@ -65,6 +65,12 @@ test('the tour reads a step, a command and a whole command line', () => {
   assert.deepEqual(read('npm run dev -- sample  node--page', 0), {
     args: ['sample', 'node--page'],
   })
+  assert.deepEqual(read(`stubs --output "my components" 'a b' c\\ d ""`, 0), {
+    args: ['stubs', '--output', 'my components', 'a b', 'c d', ''],
+  })
+  assert.deepEqual(read(`sample "node--page`, 0), {
+    args: ['sample', '"node--page'],
+  })
 })
 
 test('the tour goes step by step, and keeps its place after a mistake', async () => {
@@ -117,4 +123,24 @@ test('stubs writes a Druxt Entity wrapper for a display mode', async () => {
 
 test('a command that fails exits with its code', async () => {
   await assert.rejects(inspect('schema'), (error) => error.code === 1)
+})
+
+test('Ctrl+C stops the running step and drops the lines after it', async () => {
+  const terminal = () => Object.assign(new PassThrough(), { isTTY: true })
+  const input = terminal()
+  const ran = []
+  input.write('\r')
+  const code = await tour(
+    (args, signal) => {
+      ran.push(args[0])
+      return new Promise((done) => {
+        signal.addEventListener('abort', () => done(1))
+        input.write('views\r')
+        input.write('\u0003')
+      })
+    },
+    { input, output: terminal() },
+  )
+  assert.equal(code, 0)
+  assert.deepEqual(ran, ['sample'])
 })

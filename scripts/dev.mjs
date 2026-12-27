@@ -57,14 +57,18 @@ const mock = async () => {
  *
  * @param {string[]} argv - Its arguments.
  * @param {Record<string, string | undefined>} env - Its environment.
- * @param {import('node:child_process').StdioOptions} [stdio] - Its terminal.
+ * @param {object} [options] - How to run it.
+ * @param {import('node:child_process').StdioOptions} [options.stdio] - Its
+ *   terminal.
+ * @param {AbortSignal} [options.signal] - What stops it.
  * @returns {Promise<number>} Its exit code.
  */
-const inspect = (argv, env, stdio = 'inherit') =>
+const inspect = (argv, env, { stdio = 'inherit', signal } = {}) =>
   new Promise((done) => {
     const child = spawn(process.execPath, [BIN, ...argv], {
       env,
       stdio,
+      signal,
     })
     child.on('error', () => done(1))
     child.on('exit', (code) => done(code === null ? 1 : code))
@@ -81,8 +85,8 @@ const main = async () => {
     const env = { ...process.env, DRUXT_BASE_URL: drupal.url }
     if (argv.length) return await inspect(argv, env)
     // The tour reads the keyboard, so the command it runs doesn't.
-    return await tour((args) =>
-      inspect(args, env, ['ignore', 'inherit', 'inherit']),
+    return await tour((args, signal) =>
+      inspect(args, env, { stdio: ['ignore', 'inherit', 'inherit'], signal }),
     )
   } finally {
     await drupal.close()

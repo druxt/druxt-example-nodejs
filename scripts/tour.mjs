@@ -73,6 +73,20 @@ export const welcome = ({ prefix = '', color = false } = {}) => {
 }
 
 /**
+ * Splits a line into arguments, keeping quoted text and escaped spaces whole.
+ *
+ * @param {string} line - The line.
+ * @returns {string[]} The arguments.
+ */
+const split = (line) =>
+  (line.match(/(?:\\.|"[^"]*"|'[^']*'|[^\s])+/g) || []).map((word) =>
+    word.replace(
+      /\\(.)|"([^"]*)"|'([^']*)'/g,
+      (_, escaped, double, single) => escaped ?? double ?? single,
+    ),
+  )
+
+/**
  * Reads what was typed.
  *
  * @param {string} text - The line.
@@ -90,14 +104,15 @@ export const read = (text, next) => {
     return next < STEPS.length ? { step: next } : { args: ['--help'] }
   }
   if (/^\d+$/.test(line) && STEPS[line - 1]) return { step: line - 1 }
-  return { args: line === 'help' ? ['--help'] : line.split(/\s+/) }
+  return { args: line === 'help' ? ['--help'] : split(line) }
 }
 
 /**
  * Shows the steps, then runs what is asked for until told to stop. Where
  * nobody can type, it shows the steps as commands to copy and runs the first.
  *
- * @param {(args: string[]) => Promise<number>} run - Runs druxt-inspect.
+ * @param {(args: string[], signal?: AbortSignal) => Promise<number>} run - Runs
+ *   druxt-inspect, until the signal stops it.
  * @param {object} [streams] - The terminal.
  * @param {NodeJS.ReadStream} [streams.input] - Where the answers come from.
  * @param {NodeJS.WriteStream} [streams.output] - Where the tour is written.
@@ -118,8 +133,8 @@ export const tour = async (
   }
 
   const lines = createInterface({ input, output, prompt: '> ' })
-  // One typed while a command runs waits its turn. Ctrl+C and the end of the
-  // input both close the terminal, and a null then ends the tour.
+  // One typed while a command runs waits its turn. The end of the input closes
+  // the terminal, and a null then ends the tour.
   const typed = []
   let wake = () => {}
   const add = (line) => {
@@ -128,6 +143,13 @@ export const tour = async (
   }
   lines.on('line', add)
   lines.once('close', () => add(null))
+  // Ctrl+C stops the command that is running, and drops the ones waiting.
+  const stop = new AbortController()
+  lines.once('SIGINT', () => {
+    stop.abort()
+    typed.length = 0
+    lines.close()
+  })
   const ask = async () => {
     if (!typed.length) {
       lines.prompt()
@@ -150,7 +172,11 @@ export const tour = async (
     if (quit) break
     const chosen = STEPS[step]
     if (chosen) say(`\n${bold(chosen.title)}\n${dim(`$ ${chosen.command}`)}\n`)
-    const code = await run(chosen ? chosen.command.split(' ') : args)
+    const code = await run(
+      chosen ? chosen.command.split(' ') : args,
+      stop.signal,
+    )
+    if (stop.signal.aborted) break
     if (chosen && code === 0) {
       say(`\n${chosen.after}\n${dim(`Code: ${chosen.code}`)}`)
       next = step + 1
