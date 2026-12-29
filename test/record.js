@@ -33,9 +33,12 @@ const baseUrl = (process.env.DRUXT_BASE_URL || 'http://127.0.0.1:8888').replace(
   '',
 )
 
-// The site the tests ask for, saved in place of the one recorded from.
-const REPLAY_URL = 'http://backend.example'
-const { FIXTURES_DIR, fixtureName, normalize } = require('./adapter')
+const {
+  FIXTURES_DIR,
+  REPLAY_URL,
+  fixtureName,
+  normalize,
+} = require('./adapter')
 
 // What this run has fetched, by request. The commands repeat some requests.
 const recorded = new Map()
@@ -45,15 +48,13 @@ const recorded = new Map()
 const failed = new Set()
 
 const recordingAdapter = async (config) => {
-  const url = normalize(config.url, config.baseURL)
+  const url = normalize(config.url)
   const method = (config.method || 'get').toLowerCase()
   const key = `${method} ${url}`
 
   if (!recorded.has(key)) {
     const response = await axios({
       ...config,
-      url: baseUrl + url,
-      baseURL: undefined,
       adapter: undefined,
       validateStatus: (status) => status === 200,
     }).catch((err) => {
@@ -111,7 +112,7 @@ const save = () => {
  */
 const clients = () =>
   createClients(baseUrl, {
-    axios: axios.create({ adapter: recordingAdapter }),
+    axios: axios.create({ adapter: recordingAdapter, baseURL: baseUrl }),
   })
 
 async function main() {
@@ -122,7 +123,6 @@ async function main() {
   const { views } = require('../src/commands/views')
 
   await types(clients())
-  // The schema and stubs commands read every schema, whichever they print.
   await schema(clients(), 'node--recipe')
   await stubs(clients(), 'node--recipe')
   await sample(clients(), 'node--recipe', { limit: 3 })

@@ -21,10 +21,10 @@ const createClients = (baseUrl, options = {}) => {
     throw new Error('No baseUrl. Use --baseUrl <url> or set DRUXT_BASE_URL.')
   }
 
-  const druxt = new DruxtClient(baseUrl, options)
-  druxt.settings = options
-
-  return { druxt, schema: new DruxtSchema(baseUrl, options) }
+  return {
+    druxt: new DruxtClient(baseUrl, options),
+    schema: new DruxtSchema(baseUrl, options),
+  }
 }
 
 module.exports = { createClients }

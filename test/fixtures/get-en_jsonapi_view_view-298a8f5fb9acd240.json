@@ -13028,7 +13028,7 @@
   ],
   "links": {
     "self": {
-      "href": "http://backend.example/en/jsonapi/view/view?page%5Blimit%5D=100"
+      "href": "http://backend.example/en/jsonapi/view/view"
     }
   }
 }
