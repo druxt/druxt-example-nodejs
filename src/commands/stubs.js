@@ -1,6 +1,6 @@
 'use strict'
 
-const { schema: runSchema } = require('./schema')
+const { noSchemas, schema: runSchema } = require('./schema')
 
 /**
  * The `stubs` command: generate a Druxt Entity wrapper component stub from
@@ -90,7 +90,8 @@ const stubs = async (clients, resourceType, options = {}) => {
       .map((id) => id.split('--')[2])
     throw new Error(
       `No '${result.mode}' view schema for ${resourceType}.` +
-        (modes.length ? ` Available modes: ${modes.join(', ')}.` : ''),
+        (modes.length ? ` Available modes: ${modes.join(', ')}.` : '') +
+        (result.available.length ? '' : ` ${noSchemas(resourceType)}`),
     )
   }
 

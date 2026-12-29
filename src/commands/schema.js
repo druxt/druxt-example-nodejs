@@ -9,6 +9,10 @@
  * `getDisplayIds()` lists the ids of every enabled display.
  */
 
+// Drupal gives an empty list, not an error, when it withholds the displays.
+const noSchemas = (resourceType) =>
+  `No schemas at all for ${resourceType}. If you expected some, check in Drupal that the role you read as has the 'access druxt resources' permission.`
+
 /**
  * Runs the `schema` command.
  *
@@ -77,11 +81,11 @@ const renderSchema = (data) => {
       `No ${data.mode} schema for ${data.resourceType}.` +
       (modes.length
         ? `\nAvailable modes: ${modes.join(', ')}`
-        : `\nNo schemas at all for ${data.resourceType}.`)
+        : `\n${noSchemas(data.resourceType)}`)
     )
   }
 
   return parts.join('\n\n')
 }
 
-module.exports = { renderSchema, schema }
+module.exports = { noSchemas, renderSchema, schema }

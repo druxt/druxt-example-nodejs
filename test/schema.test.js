@@ -49,6 +49,11 @@ describe('schema command', () => {
     expect(data.available).toEqual([])
   })
 
+  test('names the permission when Drupal lists no displays', async () => {
+    const data = await schema(clients, 'node--recipe2')
+    expect(renderSchema(data)).toContain("'access druxt resources' permission")
+  })
+
   test('rejects malformed resource types', async () => {
     await expect(schema(clients, 'recipe')).rejects.toThrow(
       'Invalid resource type',

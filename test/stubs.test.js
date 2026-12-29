@@ -44,6 +44,12 @@ describe('stubs command', () => {
     ).rejects.toThrow(/Available modes: default\.$/)
   })
 
+  test('names the permission when Drupal lists no displays', async () => {
+    await expect(stubs(clients, 'node--recipe2')).rejects.toThrow(
+      "'access druxt resources' permission",
+    )
+  })
+
   test('a label cannot end the comment it is written in', () => {
     const contents = buildStub({
       id: 'node--recipe--default--view',
