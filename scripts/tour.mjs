@@ -73,16 +73,18 @@ export const welcome = ({ prefix = '', color = false } = {}) => {
 }
 
 /**
- * Splits a line into arguments, keeping quoted text and escaped spaces whole.
+ * Splits a line into arguments, keeping quoted text and escaped characters
+ * whole. In double quotes, a backslash only escapes a quote or a backslash.
  *
  * @param {string} line - The line.
  * @returns {string[]} The arguments.
  */
 const split = (line) =>
-  (line.match(/(?:\\.|"[^"]*"|'[^']*'|[^\s])+/g) || []).map((word) =>
+  (line.match(/(?:\\.|"(?:\\.|[^"\\])*"|'[^']*'|[^\s])+/g) || []).map((word) =>
     word.replace(
-      /\\(.)|"([^"]*)"|'([^']*)'/g,
-      (_, escaped, double, single) => escaped ?? double ?? single,
+      /\\(.)|"((?:\\.|[^"\\])*)"|'([^']*)'/g,
+      (_, escaped, double, single) =>
+        escaped ?? double?.replace(/\\(["\\])/g, '$1') ?? single,
     ),
   )
 

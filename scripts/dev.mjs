@@ -63,14 +63,15 @@ const mock = async () => {
  * @param {AbortSignal} [options.signal] - What stops it.
  * @returns {Promise<number>} Its exit code.
  */
-const inspect = (argv, env, { stdio = 'inherit', signal } = {}) =>
+export const inspect = (argv, env, { stdio = 'inherit', signal } = {}) =>
   new Promise((done) => {
     const child = spawn(process.execPath, [BIN, ...argv], {
       env,
       stdio,
       signal,
     })
-    child.on('error', () => done(1))
+    // A command that is stopped gives an error first, and exits after it.
+    child.on('error', ({ name }) => name === 'AbortError' || done(1))
     child.on('exit', (code) => done(code === null ? 1 : code))
   })
 

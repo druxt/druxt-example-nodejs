@@ -1,7 +1,7 @@
 // druxt-inspect against the Umami mock, as `npm run dev` runs it: a real
 // HTTP server answers, where the Jest suite replays recorded files.
 import assert from 'node:assert/strict'
-import { execFile } from 'node:child_process'
+import { ChildProcess, execFile } from 'node:child_process'
 import { existsSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { test } from 'node:test'
@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url'
 import { PassThrough } from 'node:stream'
 import { promisify } from 'node:util'
 
-import { namesDrupal } from '../scripts/dev.mjs'
+import { inspect as start, namesDrupal } from '../scripts/dev.mjs'
 import { STEPS, read, tour } from '../scripts/tour.mjs'
 
 const DEV = resolve(
@@ -67,6 +67,9 @@ test('the tour reads a step, a command and a whole command line', () => {
   })
   assert.deepEqual(read(`stubs --output "my components" 'a b' c\\ d ""`, 0), {
     args: ['stubs', '--output', 'my components', 'a b', 'c d', ''],
+  })
+  assert.deepEqual(read(String.raw`stubs "my \"cool\" parts" "C:\out"`, 0), {
+    args: ['stubs', 'my "cool" parts', String.raw`C:\out`],
   })
   assert.deepEqual(read(`sample "node--page`, 0), {
     args: ['sample', '"node--page'],
@@ -143,4 +146,13 @@ test('Ctrl+C stops the running step and drops the lines after it', async () => {
   )
   assert.equal(code, 0)
   assert.deepEqual(ran, ['sample'])
+})
+
+test('a stopped command has exited before the site it reads closes', async (t) => {
+  const spawned = t.mock.method(ChildProcess.prototype, 'spawn')
+  const stop = new AbortController()
+  const code = start(['types'], env, { stdio: 'ignore', signal: stop.signal })
+  stop.abort()
+  assert.equal(await code, 1)
+  assert.equal(spawned.mock.calls[0].this.signalCode, 'SIGTERM')
 })
