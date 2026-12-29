@@ -20,11 +20,8 @@
  * @returns {object} `{ count, views: [{ id, label, description, status, displays }] }`.
  */
 const views = async ({ druxt }) => {
-  const collection = await druxt.getCollectionAll('view--view', {
-    'page[limit]': 100,
-  })
-
-  const entities = collection.flatMap((page) => page.data)
+  const collections = await druxt.getCollectionAll('view--view')
+  const entities = collections.flatMap((collection) => collection.data)
 
   return {
     count: entities.length,

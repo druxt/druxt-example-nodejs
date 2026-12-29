@@ -3,10 +3,8 @@
 /**
  * Minimal argv parser for the druxt-inspect CLI.
  *
- * Intentionally dependency-free: the CLI's argument surface is five
- * commands with a few options, and staying dependency-free means the
- * package runs against nothing but its `druxt`/`druxt-schema` workspace
- * links - no registry fetch needed to use it.
+ * Five commands with a few options don't need a package, so the dependencies
+ * stay the ones the example is about.
  *
  * Supports:
  * - long options: `--baseUrl <url>`, `--baseUrl=<url>`, flags (`--json`)

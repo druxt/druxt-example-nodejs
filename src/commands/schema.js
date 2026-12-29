@@ -4,10 +4,9 @@
  * The `schema` command: print the Druxt schemas for a resource type and
  * display mode.
  *
- * `DruxtSchema.get()` builds schemas for every enabled entity display on the
- * backend, keyed by schema id: `<entityType>--<bundle>--<mode>--<schemaType>`
- * where schemaType is `view` or `form`. This command fetches them all once,
- * then selects the two that match the requested resource type and mode.
+ * A schema's id is `<entityType>--<bundle>--<mode>--<schemaType>`, where
+ * schemaType is `view` or `form`. `getSchemaById()` builds one schema, and
+ * `getDisplayIds()` lists the ids of every enabled display.
  */
 
 /**
@@ -34,18 +33,20 @@ const schema = async (
     )
   }
 
-  const { schemas } = await schemaClient.get()
-  const prefix = `${resourceType}--`
-  const matching = Object.keys(schemas)
-    .filter((id) => id.startsWith(prefix))
-    .sort()
+  const id = `${resourceType}--${mode}`
+  const view = await schemaClient.getSchemaById(`${id}--view`)
+  const form = await schemaClient.getSchemaById(`${id}--form`)
+  const displayIds = await schemaClient.getDisplayIds()
 
   return {
     resourceType,
     mode,
-    view: schemas[`${resourceType}--${mode}--view`] || null,
-    form: schemas[`${resourceType}--${mode}--form`] || null,
-    available: matching,
+    // getSchemaById() gives false for a display that isn't there.
+    view: view || null,
+    form: form || null,
+    available: [...displayIds]
+      .filter((displayId) => displayId.startsWith(`${resourceType}--`))
+      .sort(),
   }
 }
 

@@ -25,22 +25,18 @@ const axios = require('axios')
 
 const FIXTURES_DIR = path.join(__dirname, 'fixtures')
 
+// The site the tests ask for, saved in place of the one recorded from.
+const REPLAY_URL = 'http://backend.example'
+
 /**
  * Normalizes a request URL to its path + query string.
  *
- * @param {string} url - The URL as passed to the adapter (may be relative,
- *   absolute-with-origin, or accompanied by a separate baseURL).
- * @param {string} [baseURL] - The axios instance's baseURL, if any.
+ * @param {string} [url] - The URL as passed to the adapter, relative to the
+ *   axios instance's baseURL or absolute.
  *
  * @returns {string} e.g. `/jsonapi/node/recipe?page%5Blimit%5D=3`.
  */
-const normalize = (url, baseURL) => {
-  let full = url || ''
-  if (baseURL && !/^https?:\/\//.test(full)) {
-    full = baseURL.replace(/\/$/, '') + full
-  }
-  return full.replace(/^https?:\/\/[^/]+/, '')
-}
+const normalize = (url = '') => url.replace(/^https?:\/\/[^/]+/, '')
 
 /**
  * Maps a normalized URL to a fixture filename.
@@ -87,7 +83,7 @@ const createFixtureAxios = ({ strict = true } = {}) => {
   const misses = []
 
   const adapter = (config) => {
-    const url = normalize(config.url, config.baseURL)
+    const url = normalize(config.url)
     const method = (config.method || 'get').toLowerCase()
     const key = `${method} ${url}`
 
@@ -122,7 +118,13 @@ const createFixtureAxios = ({ strict = true } = {}) => {
     })
   }
 
-  return { axios: axios.create({ adapter }), misses }
+  return { axios: axios.create({ adapter, baseURL: REPLAY_URL }), misses }
 }
 
-module.exports = { FIXTURES_DIR, createFixtureAxios, fixtureName, normalize }
+module.exports = {
+  FIXTURES_DIR,
+  REPLAY_URL,
+  createFixtureAxios,
+  fixtureName,
+  normalize,
+}

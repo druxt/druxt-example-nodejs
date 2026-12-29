@@ -9,7 +9,7 @@ describe('stubs command', () => {
 
     expect(data.files).toHaveLength(1)
     const file = data.files[0]
-    expect(file.filename).toBe('DruxtEntityNodeRecipeDefault.vue')
+    expect(file.filename).toBe('druxt/entity/node/recipe/Default.vue')
     expect(file.contents).toContain('<slot name="field_media_image" />')
     expect(file.contents).toContain('<slot name="field_ingredients" />')
     expect(file.contents).toContain(
@@ -21,7 +21,7 @@ describe('stubs command', () => {
   test('renders file blocks for stdout', async () => {
     const data = await stubs(clients, 'node--recipe', { mode: 'default' })
     const out = renderStubs(data)
-    expect(out).toContain('# DruxtEntityNodeRecipeDefault.vue')
+    expect(out).toContain('# druxt/entity/node/recipe/Default.vue')
     expect(out).toContain('<template>')
   })
 
@@ -31,6 +31,17 @@ describe('stubs command', () => {
     ).rejects.toThrow(
       "No 'nope' view schema for node--recipe. Available modes:",
     )
+  })
+
+  test('offers only the modes that have a view display', async () => {
+    const schema = {
+      getSchemaById: async () => false,
+      getDisplayIds: async () =>
+        new Set(['user--user--default--view', 'user--user--register--form']),
+    }
+    await expect(
+      stubs({ schema }, 'user--user', { mode: 'register' }),
+    ).rejects.toThrow(/Available modes: default\.$/)
   })
 
   test('a label cannot end the comment it is written in', () => {

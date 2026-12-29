@@ -3,7 +3,9 @@
 import assert from 'node:assert/strict'
 import { ChildProcess, execFile } from 'node:child_process'
 import { existsSync } from 'node:fs'
-import { dirname, resolve } from 'node:path'
+import { mkdtemp, readFile, rm } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { dirname, join, resolve } from 'node:path'
 import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { PassThrough } from 'node:stream'
@@ -120,8 +122,18 @@ test('views lists the views and their displays', async () => {
 
 test('stubs writes a Druxt Entity wrapper for a display mode', async () => {
   const out = await inspect('stubs', 'node--recipe', '--mode', 'card')
-  assert.match(out, /DruxtEntityNodeRecipeCard\.vue/)
+  assert.match(out, /^# druxt\/entity\/node\/recipe\/Card\.vue$/m)
   assert.match(out, /<slot name="field_difficulty" \/>/)
+})
+
+test('stubs saves a wrapper at the path that is its component name', async (t) => {
+  const dir = await mkdtemp(join(tmpdir(), 'druxt-inspect-'))
+  t.after(() => rm(dir, { recursive: true }))
+  await inspect('stubs', 'node--recipe', '--mode', 'card', '--output', dir)
+  assert.match(
+    await readFile(join(dir, 'druxt/entity/node/recipe/Card.vue'), 'utf8'),
+    /name: 'DruxtEntityNodeRecipeCard'/,
+  )
 })
 
 test('a command that fails exits with its code', async () => {

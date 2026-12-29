@@ -53,16 +53,15 @@ Options:
  *
  * @returns {string} A summary of what was written.
  */
-const writeStubs = (dir, files) => {
-  fs.mkdirSync(dir, { recursive: true })
-  return files
+const writeStubs = (dir, files) =>
+  files
     .map((file) => {
       const target = path.join(dir, file.filename)
+      fs.mkdirSync(path.dirname(target), { recursive: true })
       fs.writeFileSync(target, file.contents)
       return `Wrote ${target}`
     })
     .join('\n')
-}
 
 const main = async () => {
   const { command, args, options } = parseArgs(process.argv.slice(2))
