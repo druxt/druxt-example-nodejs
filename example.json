@@ -15,12 +15,12 @@
   "license": "MIT",
   "links": {
     "repository": "https://github.com/druxt/druxt-example-nodejs",
-    "stackblitz": "https://stackblitz.com/github/druxt/druxt-example-nodejs/tree/1.0.x"
+    "stackblitz": "https://stackblitz.com/github/druxt/druxt-example-nodejs/tree/1.0.x?file=README.md"
   },
   "stackblitz": {
     "repo": "druxt/druxt-example-nodejs",
     "branch": "1.0.x",
-    "file": "src/index.js",
+    "file": "README.md",
     "view": "editor"
   }
 }

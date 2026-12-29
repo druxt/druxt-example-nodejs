@@ -15,7 +15,9 @@ UUID                                  LANG   LABEL
 
 ## Try it
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/druxt/druxt-example-nodejs/tree/1.0.x)
+`npm run dev` is a guided tour. Press Enter to go from one command to the next, or type any command of your own.
+
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/druxt/druxt-example-nodejs/tree/1.0.x?file=README.md)
 
 Or on your own machine, with Node.js 18 or later:
 
